@@ -623,6 +623,45 @@
     },
     {
       "categories": [
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Keep files and folders you use often, and open them from any workspace.",
+        "zh-CN": "收藏常用的文件和文件夹，在任意工作区快速打开。"
+      },
+      "detailSha256": "8e474244b7435e685b7e7e22c07520f38925dbd9b2fc97848f7873a404850819",
+      "download": {
+        "filesSha256": "5f44a8a2cf341a835985c398d61a74ce657407925b6f7cdbe40a9f2bd185bb2a",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/devvv33/winc-favorites/zip/df13716e7dba48ad6e83463ed1f44e083713f515"
+      },
+      "id": "devvv33.favorites",
+      "kind": "code",
+      "names": {
+        "en-US": "Favorites",
+        "zh-CN": "收藏夹"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "898327629284fd6df30165de96873dee98a6804a525cfb2d023ba7fac5b0e39a",
+      "source": {
+        "commit": "df13716e7dba48ad6e83463ed1f44e083713f515",
+        "committedAt": "2026-12-31T14:34:30+08:00",
+        "official": false,
+        "ownerId": "253401913",
+        "path": "plugins/favorites",
+        "repositoryId": "1519091388",
+        "url": "https://github.com/devvv33/winc-favorites"
+      },
+      "status": "active",
+      "version": "0.1.0",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "ai"
       ],
       "descriptions": {
@@ -847,6 +886,128 @@
       },
       "status": "active",
       "version": "0.3.2",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
+        "tools",
+        "languages"
+      ],
+      "descriptions": {
+        "en-US": "Browse and search Spring MVC / WebFlux endpoints via standard LSP workspace/symbol and AntPath URL matching.",
+        "zh-CN": "基于标准 LSP workspace/symbol 与 AntPath URL 匹配，在侧栏与快捷键中快速查询并跳转到 Spring 接口方法。"
+      },
+      "detailSha256": "e8fd9a4c8d22e0af6311b2c46a85a0e96deae09d933034f5e867c681c1e9319e",
+      "download": {
+        "filesSha256": "945a3092e24e3affa241607c2a57735fb3bc1d475d778822b5a9606bcf8b0ca9",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/FantasyDream/winc-plugins/zip/1104a8839b066020418a809e45ef859e2b91b23d"
+      },
+      "id": "fantasydream.spring-endpoints",
+      "kind": "code",
+      "names": {
+        "en-US": "Spring Endpoints",
+        "zh-CN": "Spring 端点查询"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "registrationSha256": "2949aaa0ccacab2582bfe54e805135188f7d0d44233e8dcde2d23f33d48c78fa",
+      "source": {
+        "commit": "1104a8839b066020418a809e45ef859e2b91b23d",
+        "committedAt": "2026-12-31T15:47:18+08:00",
+        "official": false,
+        "ownerId": "24907641",
+        "path": "plugins/spring-endpoints",
+        "repositoryId": "1518870897",
+        "url": "https://github.com/FantasyDream/winc-plugins"
+      },
+      "status": "active",
+      "version": "0.2.0",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
+        "languages",
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Show clickable IDEA-style gutter icons via standard LSP to jump between interfaces, supertypes, implementations, overridden methods, and MyBatis Mapper XMLs.",
+        "zh-CN": "基于标准 LSP 在行号栏显示可点击的 IDEA 风格图标，在接口/父类、实现类/重写方法以及 MyBatis Mapper XML 之间双向跳转。"
+      },
+      "detailSha256": "7ef028e691e077404c63b21dfb39e48337c1200c09895bf415776b5b0a1f1eee",
+      "download": {
+        "filesSha256": "e8bf215bd3622ca3a04b1691376859c33a7e7f76f5f98d383fd2b31dfa6562f7",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/FantasyDream/winc-plugins/zip/1104a8839b066020418a809e45ef859e2b91b23d"
+      },
+      "id": "fantasydream.type-navigation",
+      "kind": "code",
+      "names": {
+        "en-US": "Type & Implementation Navigation",
+        "zh-CN": "接口与实现跳转"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "registrationSha256": "6dabe814518035212a98565f68ee1348569b63baf8b01a0f889baf394f6106e9",
+      "source": {
+        "commit": "1104a8839b066020418a809e45ef859e2b91b23d",
+        "committedAt": "2026-12-31T15:47:18+08:00",
+        "official": false,
+        "ownerId": "24907641",
+        "path": "plugins/type-navigation",
+        "repositoryId": "1518870897",
+        "url": "https://github.com/FantasyDream/winc-plugins"
+      },
+      "status": "active",
+      "version": "0.2.0",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
+        "localizations"
+      ],
+      "descriptions": {
+        "en-US": "Japanese interface localization for Winc."
+      },
+      "detailSha256": "555f13328e8a93fae6107dc66f98ca33ec704093586052182f3b98376d5d693a",
+      "download": {
+        "filesSha256": "8db4b615c5e18818fafbc4a0c70a067edc173dbf1ecef6f536b4babba7f3fea3",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/hebekeg/winc-japanese/zip/099da3193286a6dd1c2b3971902b84c1b8dd38d1"
+      },
+      "id": "hebekeg.japanese",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Japanese Language Pack"
+      },
+      "permissions": [],
+      "platforms": [],
+      "registrationSha256": "277e58fadcfac6242a67ac9a3dd0e0996dcea7417c7aa05957e4df5e3a2712e9",
+      "source": {
+        "commit": "099da3193286a6dd1c2b3971902b84c1b8dd38d1",
+        "committedAt": "2026-12-31T18:30:40+09:00",
+        "official": false,
+        "ownerId": "32514646",
+        "path": "plugins/hebekeg.japanese",
+        "repositoryId": "1519164962",
+        "url": "https://github.com/hebekeg/winc-japanese"
+      },
+      "status": "active",
+      "version": "0.1.0",
       "winc": ">=0.4.0"
     },
     {
@@ -1322,6 +1483,44 @@
       "winc": ">=0.4.0"
     },
     {
+      "categories": [
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "通用 Android 工具栏（强停、构建安装启动、清理、配置），模块、包名、启动 Activity 支持自动检测与插件设置覆盖，按钮零弹窗在终端实时执行。"
+      },
+      "detailSha256": "ca49445ffb117183b86b986c8834f8afb8fbf34f6590dbcb4388be748257126f",
+      "download": {
+        "filesSha256": "5a4280aed76d513abc054306a15aac1af8024b0d0ea77335e8573df0631032bb",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/JFly-tk/winc-plugin-android-build-bar/zip/c22b43c22ab83854a6bc5212492d237072619723"
+      },
+      "id": "jfly-tk.android-build-bar",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Android 构建调试栏"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "registrationSha256": "7a7530af912a51abc4dd92b6aeaf5e4b34dacf3dc648d0ef128f6ad4c83409c5",
+      "source": {
+        "commit": "c22b43c22ab83854a6bc5212492d237072619723",
+        "committedAt": "2026-12-31T10:56:10+08:00",
+        "official": false,
+        "ownerId": "221001206",
+        "path": "plugins/android-build-bar",
+        "repositoryId": "1517802881",
+        "url": "https://github.com/JFly-tk/winc-plugin-android-build-bar"
+      },
+      "status": "active",
+      "version": "0.0.1",
+      "winc": ">=0.4.0"
+    },
+    {
       "descriptions": {
         "en-US": "Real-time Linux monitoring for CPU, memory, disk, processes, and network I/O with a zero-dependency interactive terminal dashboard.",
         "zh-CN": "实时监控 Linux 系统 CPU、内存、磁盘、进程与网络 I/O，提供零依赖终端交互面板。"
@@ -1628,6 +1827,42 @@
     },
     {
       "categories": [
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "监控当前 Linux SSH 主机与多卡 GPU。进程命令原样显示。Monitor Linux over SSH, including multiple GPUs. Process arguments are shown without masking."
+      },
+      "detailSha256": "d4995e61c306b986739f2f3e3254185cd67e2b0e6c08a6041a51fa5c7f3c1e38",
+      "download": {
+        "filesSha256": "a5afd09acaa6f61dbbea3201eb07fe0674e5813a1dd828671568486914c3e342",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/ticatt/winc-ssh-monitor/zip/c67aeb25b518678fd88b73260e9dd350bfcaa5d4"
+      },
+      "id": "lab.ssh-metrics",
+      "kind": "code",
+      "names": {
+        "en-US": "系统监控 · SSH Monitor"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "692e75c947abcac3d852e4c735269048703616f757e44d161533eca0c45b9346",
+      "source": {
+        "commit": "c67aeb25b518678fd88b73260e9dd350bfcaa5d4",
+        "committedAt": "2026-12-31T14:44:44+08:00",
+        "official": false,
+        "ownerId": "172378148",
+        "path": "plugins/ssh-monitor",
+        "repositoryId": "1519041424",
+        "url": "https://github.com/ticatt/winc-ssh-monitor"
+      },
+      "status": "active",
+      "version": "1.0.0",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "themes"
       ],
       "descriptions": {
@@ -1921,6 +2156,49 @@
       "winc": ">=0.4.0"
     },
     {
+      "categories": [
+        "languages",
+        "snippets",
+        "formatters"
+      ],
+      "descriptions": {
+        "en-US": "Highlight, complete, validate and format .imc configuration files with oime-imc.",
+        "zh-CN": "为 .imc 配置文件提供高亮、片段、布尔值补全、实时语法检查和格式化。"
+      },
+      "detailSha256": "941c498611a3aebabfc40d5278c4c2e5a86a06937610ca592e08c6f60ea010a9",
+      "download": {
+        "filesSha256": "1522850aabbb1280f1fe1a72f52d7303c44f0ce92aab89fa3fa30c268797e0b3",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/zaoangod/winc-plugin-oime-imc/zip/1a79e6643f95e9741ef0a775891893f681dd4517"
+      },
+      "id": "oime.imc",
+      "kind": "code",
+      "names": {
+        "en-US": "Oime Imc"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux"
+      ],
+      "registrationSha256": "b48c86d950cb3a4a6a4171fa5757b7843d5f4b8572a1d66836aa503e4a9887ae",
+      "source": {
+        "commit": "1a79e6643f95e9741ef0a775891893f681dd4517",
+        "committedAt": "2026-12-31T07:17:00Z",
+        "official": false,
+        "ownerId": "15064137",
+        "path": "plugins/imc",
+        "repositoryId": "1518972295",
+        "url": "https://github.com/zaoangod/winc-plugin-oime-imc"
+      },
+      "status": "active",
+      "version": "0.0.1",
+      "winc": ">=0.4.0,<0.5.0"
+    },
+    {
       "descriptions": {
         "en-US": "Switch between projects in a single Winc window. Group related projects and choose the order within each group.",
         "zh-CN": "在同一个 Winc 窗口中切换多个项目，按需分组，自定义组内顺序。",
@@ -2074,6 +2352,44 @@
       },
       "status": "active",
       "version": "0.2.0",
+      "winc": ">=0.4.0"
+    },
+    {
+      "descriptions": {
+        "en-US": "Generate compile_commands.json and .clangd for Keil MDK and IAR projects.",
+        "zh-CN": "为 Keil MDK 与 IAR 工程生成 compile_commands.json 和 .clangd 配置。"
+      },
+      "detailSha256": "04cc67f9b219d43f508ce9e7c3b3487b6952b2e160e5b8305c8538727dedad1b",
+      "download": {
+        "filesSha256": "4a8385d5c828d060b4f9399ecc20ada931111f59529d6f8529fdacbea4712681",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/ProudRabbit/winc-embedded-ccgen/zip/b961591995195bd0a0671ebaca70cc767ef34813"
+      },
+      "id": "proudrabbit.embedded-ccgen",
+      "kind": "code",
+      "names": {
+        "en-US": "Embedded CCGen",
+        "zh-CN": "生成Embed编译数据库"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "registrationSha256": "e2da45980e1c0690727b9ac01d743fda8eb5b770f0e463554254f3c9b9a83e9a",
+      "source": {
+        "commit": "b961591995195bd0a0671ebaca70cc767ef34813",
+        "committedAt": "2026-12-31T14:52:36+08:00",
+        "official": false,
+        "ownerId": "56437960",
+        "path": "plugins/embedded-ccgen",
+        "repositoryId": "1518139364",
+        "url": "https://github.com/ProudRabbit/winc-embedded-ccgen"
+      },
+      "status": "active",
+      "version": "0.1.2",
       "winc": ">=0.4.0"
     },
     {
@@ -4934,8 +5250,8 @@
       "winc": ">=0.4.0"
     }
   ],
-  "publishedAt": "2026-12-31T12:09:32+00:00",
-  "registryCommit": "e8887e3368d76f2b0c997a91bd7d7257cda0474e",
+  "publishedAt": "2026-12-31T12:15:02+00:00",
+  "registryCommit": "99e8a7cafebbac4be410945cdf99298279a6c871",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": [
