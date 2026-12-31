@@ -2925,11 +2925,11 @@
         "en-US": "Work with coding agents such as Claude Code, Codex, Antigravity and Gemini CLI in a panel beside the editor and review the changes they make.",
         "zh-CN": "在编辑器旁的面板中使用 Claude Code、Codex、Antigravity 和 Gemini CLI 等编程智能体，并审阅它们做出的修改。"
       },
-      "detailSha256": "cbc7dacd8a815621745a439df759a3148734a37a8ba8a3bc1acbbd7cbb8db50f",
+      "detailSha256": "9e32f78497c14506c459a3a59cb94b249f9f61c2e21668950b853ad63ef1322c",
       "download": {
-        "filesSha256": "7badd164a52eddff1c96603dd5520d0a55a003477e5922dc6ff9b374eaaae967",
+        "filesSha256": "6c3d0d4bd43643cc8bbfda2612b1537072b7ec134c073385919bcd359f7f108a",
         "type": "github-archive",
-        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/cfbdb476fcb941cba1bd373d8c16ec1524f93049"
+        "url": "https://codeload.github.com/DEEIX-AI/winc-plugins/zip/947206deb4ec1c16875076081e8ed1634a0adf95"
       },
       "id": "winc.agent",
       "kind": "code",
@@ -2944,10 +2944,10 @@
         "terminals"
       ],
       "platforms": [],
-      "registrationSha256": "76bc39606c4c3734acb1a99b1f9867178e2c303cb8c292b9a5cfc34b28d68074",
+      "registrationSha256": "769c1fa0e3fca1550b941e85342a34e5b05c1352e573d55e1652ef550177d262",
       "source": {
-        "commit": "cfbdb476fcb941cba1bd373d8c16ec1524f93049",
-        "committedAt": "2026-12-31T13:23:13Z",
+        "commit": "947206deb4ec1c16875076081e8ed1634a0adf95",
+        "committedAt": "2026-12-31T15:04:05Z",
         "official": true,
         "ownerId": "282221413",
         "path": "plugins/agent",
@@ -2955,7 +2955,7 @@
         "url": "https://github.com/DEEIX-AI/winc-plugins"
       },
       "status": "active",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "winc": ">=0.4.0"
     },
     {
@@ -5250,8 +5250,8 @@
       "winc": ">=0.4.0"
     }
   ],
-  "publishedAt": "2026-12-31T13:24:04+00:00",
-  "registryCommit": "d41da79482d27106934b6f6129235e12e19881f1",
+  "publishedAt": "2026-12-31T15:04:36+00:00",
+  "registryCommit": "68d6acc0e9b2753b053f6662eeec1440705fed53",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": [
