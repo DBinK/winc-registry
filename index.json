@@ -319,6 +319,40 @@
         "themes"
       ],
       "descriptions": {
+        "en-US": "Retro groove color schemes for Winc, ported from gruvbox."
+      },
+      "detailSha256": "a320cc1cbfee22de3a2ee3e1340b12edee349a699fff06c007975fa7b92533aa",
+      "download": {
+        "filesSha256": "3ef09e2d7ba0bba885964aad35d0061e3678505b2d50d5983f28b3ffe7181000",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/cainiao1992/winc-theme-gruvbox/zip/de0e30691406569268d7dd7f50a62c707e6a40da"
+      },
+      "id": "cainiao1992.theme-gruvbox",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Gruvbox"
+      },
+      "permissions": [],
+      "platforms": [],
+      "registrationSha256": "aa324424dddd25cf4077dd8565f3c15d79de8378b251392dc03c675bfb9df50e",
+      "source": {
+        "commit": "de0e30691406569268d7dd7f50a62c707e6a40da",
+        "committedAt": "2026-12-31T22:23:48+08:00",
+        "official": false,
+        "ownerId": "18435004",
+        "path": "plugins/gruvbox",
+        "repositoryId": "1519501643",
+        "url": "https://github.com/cainiao1992/winc-theme-gruvbox"
+      },
+      "status": "active",
+      "version": "0.1.1",
+      "winc": ">=0.3.978"
+    },
+    {
+      "categories": [
+        "themes"
+      ],
+      "descriptions": {
         "en-US": "Shows Material-style file icons by name and extension in the file tree, tabs and search results.",
         "zh-CN": "根据文件名和扩展名，在文件树、标签页和搜索结果中显示 Material 风格的文件图标。"
       },
@@ -1487,13 +1521,13 @@
         "tools"
       ],
       "descriptions": {
-        "en-US": "通用 Android 工具栏（强停、构建安装启动、清理、配置），模块、包名、启动 Activity 支持自动检测与插件设置覆盖，按钮零弹窗在终端实时执行。"
+        "en-US": "通用 Android 工具栏（强停、构建安装启动、清理、配置），模块、包名、启动 Activity 支持自动检测与插件设置覆盖，支持 product flavor 与 applicationIdSuffix，按钮零弹窗在终端实时执行。"
       },
-      "detailSha256": "ca49445ffb117183b86b986c8834f8afb8fbf34f6590dbcb4388be748257126f",
+      "detailSha256": "a377ff76afd472f12a349fc7babc027184a0c1adcd3b8050d0de92ef51beb9a0",
       "download": {
-        "filesSha256": "5a4280aed76d513abc054306a15aac1af8024b0d0ea77335e8573df0631032bb",
+        "filesSha256": "c98faf7c7e8567ab9cd568979a7e304652634c64a528489d9ff270b0b25514af",
         "type": "github-archive",
-        "url": "https://codeload.github.com/JFly-tk/winc-plugin-android-build-bar/zip/c22b43c22ab83854a6bc5212492d237072619723"
+        "url": "https://codeload.github.com/JFly-tk/winc-plugin-android-build-bar/zip/cd2a6dc0cd842d4f72f515db942edd92e1e77f82"
       },
       "id": "jfly-tk.android-build-bar",
       "kind": "declarative",
@@ -1506,15 +1540,53 @@
       "platforms": [
         "windows"
       ],
-      "registrationSha256": "7a7530af912a51abc4dd92b6aeaf5e4b34dacf3dc648d0ef128f6ad4c83409c5",
+      "registrationSha256": "ce686aa0df837dcf3d24bb40b48cfc9d95d82034f5f1c3fb94011b34ba0b107f",
       "source": {
-        "commit": "c22b43c22ab83854a6bc5212492d237072619723",
-        "committedAt": "2026-12-31T10:56:10+08:00",
+        "commit": "cd2a6dc0cd842d4f72f515db942edd92e1e77f82",
+        "committedAt": "2026-12-31T21:23:31+08:00",
         "official": false,
         "ownerId": "221001206",
         "path": "plugins/android-build-bar",
         "repositoryId": "1517802881",
         "url": "https://github.com/JFly-tk/winc-plugin-android-build-bar"
+      },
+      "status": "active",
+      "version": "0.0.2",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "通用 CMake 工具栏（结束、构建运行、清理、配置），构建参数通过插件设置配置，按钮零弹窗在集成终端实时执行并同步问题面板。"
+      },
+      "detailSha256": "4cf5189b8d4eca671846567b11ff459f766a4d2b9936371b19fd8df670c35025",
+      "download": {
+        "filesSha256": "569ccd4f2fb8afa969daace9caf929ec2653313ea25a0125fb72c2d546548791",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/JFly-tk/winc-plugin-cmake-build-bar/zip/f784d35784f1e7b6695877a33c8fc14f82c5feab"
+      },
+      "id": "jfly-tk.cmake-build-bar",
+      "kind": "declarative",
+      "names": {
+        "en-US": "CMake 构建调试栏"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "registrationSha256": "12681b01820739e972a3e16d5498b993855ab15d2955a9ff02c8724962e4de43",
+      "source": {
+        "commit": "f784d35784f1e7b6695877a33c8fc14f82c5feab",
+        "committedAt": "2026-12-31T10:56:10+08:00",
+        "official": false,
+        "ownerId": "221001206",
+        "path": "plugins/cmake-build-bar",
+        "repositoryId": "1517971583",
+        "url": "https://github.com/JFly-tk/winc-plugin-cmake-build-bar"
       },
       "status": "active",
       "version": "0.0.1",
@@ -2079,6 +2151,85 @@
     },
     {
       "categories": [
+        "languages"
+      ],
+      "descriptions": {
+        "en-US": "Dim Markdown syntax in the source editor using theme colors.",
+        "zh-CN": "在源码编辑器中用主题色弱化 Markdown 语法标记。"
+      },
+      "detailSha256": "03f5df8f6a25bfa0f5f4f6c0fce77504f4d10776601fce3d997697e1e5ef1c48",
+      "download": {
+        "filesSha256": "19155038e4d44b717b80351e4d34e4ab1e6d89379ccd9669a259f5803e1f9779",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/haimu0427/MdInline/zip/2534ab27a1160ce565a6c5c2a2aa77e3d8818cf5"
+      },
+      "id": "mdinline.lite",
+      "kind": "code",
+      "names": {
+        "en-US": "MdInline Lite"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "1ac84aa2f7cfc53384c076266659a70ca1064dacaf6ce76f9edc9b9c96beaf28",
+      "source": {
+        "commit": "2534ab27a1160ce565a6c5c2a2aa77e3d8818cf5",
+        "committedAt": "2026-12-31T12:56:26Z",
+        "official": false,
+        "ownerId": "177769575",
+        "path": "plugins/mdinline-lite",
+        "repositoryId": "1519419240",
+        "url": "https://github.com/haimu0427/MdInline"
+      },
+      "status": "active",
+      "version": "0.1.1",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Install Mermaid CLI (mmdc) separately for previews and SVG/PNG export. Panning and copying labels require the project's pinned dependencies.",
+        "zh-CN": "需另装 Mermaid CLI（mmdc）才能预览图表和导出 SVG 或 PNG。安装项目锁定的依赖后，可拖动平移、双击复制文字。"
+      },
+      "detailSha256": "a0dde98b56d382144f2916a5594f5ae84ea79939cb0e5330125a730034b1be2f",
+      "download": {
+        "filesSha256": "16a002f1a04315572b7932024a46633c1f150ab7287840f6241140e263671c0d",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/FlyDangerFox/winc-mermaid/zip/715a720b5c837d3f6ac0405408669f27e606ed70"
+      },
+      "id": "mermaid-tools.export",
+      "kind": "code",
+      "names": {
+        "en-US": "Mermaid Preview & Export"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux"
+      ],
+      "registrationSha256": "ca3eb9d36f1d503d14df2a01d8b7c8c225475dd52fc2ab233597e69c5dfa4fdb",
+      "source": {
+        "commit": "715a720b5c837d3f6ac0405408669f27e606ed70",
+        "committedAt": "2026-12-31T21:19:55+08:00",
+        "official": false,
+        "ownerId": "35953507",
+        "path": "plugins/mermaid-export",
+        "repositoryId": "1519178367",
+        "url": "https://github.com/FlyDangerFox/winc-mermaid"
+      },
+      "status": "active",
+      "version": "0.3.6",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "tools"
       ],
       "descriptions": {
@@ -2610,6 +2761,46 @@
       "status": "active",
       "version": "1.2.0",
       "winc": ">=0.3.1030"
+    },
+    {
+      "categories": [
+        "languages"
+      ],
+      "descriptions": {
+        "en-US": "按构建配置切换 compile_commands.json，各配置的 clangd 索引独立保存。配置管理入口：状态栏图标、标签栏按钮或命令面板中的“clangd 构建配置”。"
+      },
+      "detailSha256": "cf309dcc31341ba2b225a100e923eb981a837a53d90862b33099cd3379e1f68d",
+      "download": {
+        "filesSha256": "d5e2edd4b8914343e38a5f378db46fd3de59ad810e93aa2e2e259a1513207d42",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/SdKay/winc-clangd-profiles/zip/1dc1f998cd2db5ab1150f595bf42184b81df2d85"
+      },
+      "id": "sdking.clangd-profiles",
+      "kind": "code",
+      "names": {
+        "en-US": "Clangd Profiles"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "registrationSha256": "b74ff0d111ed8bf31323dd01acf6c503f25046cf3356edd6e53132779d1eded8",
+      "source": {
+        "commit": "1dc1f998cd2db5ab1150f595bf42184b81df2d85",
+        "committedAt": "2026-12-31T20:38:38+08:00",
+        "official": false,
+        "ownerId": "18526517",
+        "path": "plugins/clangd-profiles",
+        "repositoryId": "1519239632",
+        "url": "https://github.com/SdKay/winc-clangd-profiles"
+      },
+      "status": "active",
+      "version": "0.1.1",
+      "winc": ">=0.4.0"
     },
     {
       "categories": [
@@ -5250,8 +5441,8 @@
       "winc": ">=0.4.0"
     }
   ],
-  "publishedAt": "2026-12-31T15:04:36+00:00",
-  "registryCommit": "68d6acc0e9b2753b053f6662eeec1440705fed53",
+  "publishedAt": "2026-12-31T15:54:45+00:00",
+  "registryCommit": "828fef4142999fdfea9094ae6118e9290f5c1824",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": [
