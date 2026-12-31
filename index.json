@@ -206,11 +206,11 @@
         "en-US": "Plain-text .todo task manager with timekeeping, Archive, priority sorting, Doing/Critical/Files/Code sidebar, and multi-project overview.",
         "zh-CN": "纯文本 .todo 任务管理插件：支持任务计时、一键归档、优先级排序、Doing/Critical/Files/Code 四栏侧边栏与跨项目总览页。"
       },
-      "detailSha256": "9d5f83199212e37cf8cfc34ea38a2611706ee48967852ff8ec4dd162ecb704bd",
+      "detailSha256": "fa0dcdbfc0511c5b99a8e0371667f859acb6ef6dee169030ae3656aef664e910",
       "download": {
-        "filesSha256": "8129abf84b870fb986adbb1cf9284d351a953f499a13c7667b48be6317870ea5",
+        "filesSha256": "718229416984ffd31815c86103199b73e4c951b7a4d225584b18ba50628c2177",
         "type": "github-archive",
-        "url": "https://codeload.github.com/AshCove/winc-todo-plus/zip/901e6d6ca1a40d83fd29c6322322b22d4e609474"
+        "url": "https://codeload.github.com/AshCove/winc-todo-plus/zip/6a38a686403f8bae95dc93c2fdff23df95cb0bee"
       },
       "id": "ashcove.todo-plus",
       "kind": "code",
@@ -219,16 +219,17 @@
         "zh-CN": "Todo++"
       },
       "permissions": [
+        "commands",
         "edit",
         "file",
         "process",
         "projects"
       ],
       "platforms": [],
-      "registrationSha256": "eaa9de082b974f20d81483f9aed23f3520e3f82dfb9c8dfbeea09a236c7606f2",
+      "registrationSha256": "0f13c3836152b62e0223517b39a90be629e3397fc7c38fb17b808b14a7b2e8ea",
       "source": {
-        "commit": "901e6d6ca1a40d83fd29c6322322b22d4e609474",
-        "committedAt": "2026-12-31T10:04:47+08:00",
+        "commit": "6a38a686403f8bae95dc93c2fdff23df95cb0bee",
+        "committedAt": "2026-12-31T15:14:50+08:00",
         "official": false,
         "ownerId": "37875420",
         "path": "plugins/todo-plus",
@@ -236,7 +237,7 @@
         "url": "https://github.com/AshCove/winc-todo-plus"
       },
       "status": "active",
-      "version": "0.3.2",
+      "version": "0.4.0",
       "winc": ">=0.4.0"
     },
     {
@@ -359,11 +360,11 @@
         "zh-CN": "为 JSON 和 JSONC 提供语法诊断、JSON Schema 校验、补全和悬停说明。使用独立语言服务器，无需安装 VS Code。",
         "zh-Hant": "為 JSON 和 JSONC 提供語法診斷、JSON Schema 驗證、補全和懸停說明。使用獨立語言伺服器，無需安裝 VS Code。"
       },
-      "detailSha256": "32369ad74214ec62c1a5ef7c1e99fb14747c17519177d06d0892390dd5d47272",
+      "detailSha256": "80c05274a17227596f8cdbac035a1db8d731305c630b3d2dd4696db6b780c79a",
       "download": {
-        "filesSha256": "bf4f0ee7e63fa621ebf4133ed53db9fa20be27523466db34aa86ec32820e00d5",
+        "filesSha256": "1ac292bccc4c5143e631cfc6a0aa025b972fdbb6e977612b7db068f66c2b7263",
         "type": "github-archive",
-        "url": "https://codeload.github.com/Cle2ment/winc-json-lsp/zip/60d239cae850a5f0e8d374d0f1aeecb7a03c9c9e"
+        "url": "https://codeload.github.com/Cle2ment/winc-jsonc-support/zip/f5fb408994355c79fcad02b0f750822bf0e7108c"
       },
       "id": "cle2ment.json-lsp",
       "kind": "declarative",
@@ -376,18 +377,18 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "121b00b33fb7161732341679431d49e7926d4d15bfbb68dfeb1ec876618824a2",
+      "registrationSha256": "e192920d1f568f9f2136f36a254c4e58476bba57eedc061872a718d31554f8a0",
       "source": {
-        "commit": "60d239cae850a5f0e8d374d0f1aeecb7a03c9c9e",
-        "committedAt": "2026-12-18T19:18:34+08:00",
+        "commit": "f5fb408994355c79fcad02b0f750822bf0e7108c",
+        "committedAt": "2026-12-31T19:04:54+08:00",
         "official": false,
         "ownerId": "88412363",
         "path": "plugins/cle2ment.json-lsp",
         "repositoryId": "1500182129",
-        "url": "https://github.com/Cle2ment/winc-json-lsp"
+        "url": "https://github.com/Cle2ment/winc-jsonc-support"
       },
-      "status": "active",
-      "version": "1.1.1",
+      "status": "deprecated",
+      "version": "1.1.2",
       "winc": ">=0.3.798"
     },
     {
@@ -664,11 +665,11 @@
       "descriptions": {
         "en-US": "Independent native diagram editor for Winc with native UI controls, draw.io file compatibility, and no WebView"
       },
-      "detailSha256": "ef95a7f6415d4b08726a56ab086d7a2ffcc51b38357c8670485c6c44580fe734",
+      "detailSha256": "5ac720541e2a976a75dd15d3bfd889b7c8bd7814361e3e43e1f2e34540ccc4b1",
       "download": {
-        "filesSha256": "8772af0824dfa7fadecbded61f3e89e1acfccbb0155058b69fa62fe55af13475",
+        "filesSha256": "69b92a10f6f78cf0692fae6513f147f534ba46bbe7d8e8f976425317d977ca10",
         "type": "github-archive",
-        "url": "https://codeload.github.com/EthanDot666/winc-native-diagrams/zip/bc5f13d7a930b7d064ec3c614df2515e34b9f3bb"
+        "url": "https://codeload.github.com/EthanDot666/winc-native-diagrams/zip/06ab9ee80d867df3fd0a555008fd23b71bbe50c9"
       },
       "id": "dot.drawio-native",
       "kind": "code",
@@ -683,10 +684,10 @@
         "windows",
         "linux"
       ],
-      "registrationSha256": "97ae9011fc85a5953a1852aaec8734b8ed96040af547068b2b59443f3607d6e3",
+      "registrationSha256": "643ac2ee1e7d507f3a1830291726eefa5b288be6df344cae2a150151641cd2ac",
       "source": {
-        "commit": "bc5f13d7a930b7d064ec3c614df2515e34b9f3bb",
-        "committedAt": "2026-12-30T10:01:15+08:00",
+        "commit": "06ab9ee80d867df3fd0a555008fd23b71bbe50c9",
+        "committedAt": "2026-12-31T10:03:46+08:00",
         "official": false,
         "ownerId": "374635107",
         "path": "plugins/native-diagrams",
@@ -694,7 +695,7 @@
         "url": "https://github.com/EthanDot666/winc-native-diagrams"
       },
       "status": "active",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "winc": ">=0.4.0"
     },
     {
@@ -1552,13 +1553,13 @@
         "themes"
       ],
       "descriptions": {
-        "en-US": "Vue 模板与样式高亮，支持组件、变量和样式类跳转。启用后会替代官方 JavaScript 插件的 Vue 服务，.vue 文件将不再有该服务提供的补全和诊断。需要 Node.js 18 或更高版本。"
+        "en-US": "Vue 模板与样式高亮，支持组件、变量、样式类和 npm 包跳转，可按标签前缀定位常用 UI 组件。启用后会替代官方 JavaScript 插件的 Vue 服务，.vue 文件将不再有该服务提供的补全和诊断。需要 Node.js 18 或更高版本。"
       },
-      "detailSha256": "93840f0c4a284a6d276200aa928cdc10ec3c1be5ac1931dc5ff60a20c971f033",
+      "detailSha256": "a917f3cc2300a13a055b493a1602374ae8bfe2de7d2115fe0537a070ffbd8595",
       "download": {
-        "filesSha256": "49099ab4c522624247f99e8de7d78d78524ba0487d356f78b709964b9efc4761",
+        "filesSha256": "fc533b237686019d62f555312102a7298aca8e43fabd3f98e2363bdfc215e6ca",
         "type": "github-archive",
-        "url": "https://codeload.github.com/qiukangsong1992-sketch/winc-vue-review/zip/59fe871c43bf3e0c40ed1941f96ff496d082ba91"
+        "url": "https://codeload.github.com/qiukangsong1992-sketch/winc-vue-review/zip/6f572946e92f5649307ceee72bd81de60ec8ccfe"
       },
       "id": "karson1992.vue-review",
       "kind": "declarative",
@@ -1573,10 +1574,10 @@
         "macos",
         "linux"
       ],
-      "registrationSha256": "1d47aea0906cb769e941251a700acb4fd87cd750e9356d4bf98862f47e70550e",
+      "registrationSha256": "ba6a660d1bd087ade0d32215fccb6aa4f4e6bccba746920fecba56a800ad384f",
       "source": {
-        "commit": "59fe871c43bf3e0c40ed1941f96ff496d082ba91",
-        "committedAt": "2026-12-30T11:38:12+08:00",
+        "commit": "6f572946e92f5649307ceee72bd81de60ec8ccfe",
+        "committedAt": "2026-12-31T18:23:52+08:00",
         "official": false,
         "ownerId": "278322017",
         "path": "plugins/vue-review",
@@ -1584,7 +1585,7 @@
         "url": "https://github.com/qiukangsong1992-sketch/winc-vue-review"
       },
       "status": "active",
-      "version": "0.3.3",
+      "version": "0.3.8",
       "winc": ">=0.4.0"
     },
     {
@@ -1595,11 +1596,11 @@
         "en-US": "Preview AVIF, HEIC, HEIF, JPEG XL, PSD, ICNS, TGA, QOI, DDS, EXR, HDR and Netpbm images in zoomable tabs.",
         "zh-CN": "在可缩放的标签页中预览 AVIF、HEIC、HEIF、JPEG XL、PSD、ICNS、TGA、QOI、DDS、EXR、HDR 和 Netpbm 图片。"
       },
-      "detailSha256": "4cd2f54aa3e1228c268245243d74fd5b27f1c9c97c05448409b0b6d1e328be0c",
+      "detailSha256": "6bc8c1e30aff783883c9b717e79b0aedaa605656a223a522453781dad8eb7be9",
       "download": {
-        "filesSha256": "9416421ac500d8743f01b494f710ae43df1e3b36858139b529efff2a3684b83b",
+        "filesSha256": "558c0a70b7d1541300d8f84ac9242eefd81091f2b72d5a11562c819ae5d08da9",
         "type": "github-archive",
-        "url": "https://codeload.github.com/kimbleex/winc-image-preview/zip/a334abcf1a5b563e70606a0f4599c7749119aec1"
+        "url": "https://codeload.github.com/kimbleex/winc-image-preview/zip/f64a73f8a95f19f5d2ab8f5422d8e9c7d48d1efc"
       },
       "id": "kimbleex.image-preview",
       "kind": "code",
@@ -1611,10 +1612,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "1f0ea43d9dd32fd18cfe7cb9faff6243bd529c32f720edcf1c62dc5a7159dd58",
+      "registrationSha256": "97a772774992353abb20d725428b62379ba1a412277bd12d296b33ab75ce6f77",
       "source": {
-        "commit": "a334abcf1a5b563e70606a0f4599c7749119aec1",
-        "committedAt": "2026-12-29T10:39:31+08:00",
+        "commit": "f64a73f8a95f19f5d2ab8f5422d8e9c7d48d1efc",
+        "committedAt": "2026-12-31T11:35:20+08:00",
         "official": false,
         "ownerId": "173974903",
         "path": "plugins/image-preview",
@@ -1622,7 +1623,7 @@
         "url": "https://github.com/kimbleex/winc-image-preview"
       },
       "status": "active",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "winc": ">=0.4.0"
     },
     {
@@ -2004,11 +2005,11 @@
         "en-US": "Package, debug, and generate LuaLS API definitions for Factorio mods.",
         "zh-CN": "提供 Factorio Mod 一键打包、更新日志日期、离线 API 类型生成与 2.1+ 原生断点调试。"
       },
-      "detailSha256": "fad471cda4b47377729c10678a380e064eaf561fdf8621840581679c6121cfdc",
+      "detailSha256": "28cfe75c981febb1383085c000150ece64ad918206de329e8707ad840b6a5862",
       "download": {
-        "filesSha256": "0820095b17344787b94f400efbf34575488daf99ac2aa8e6cb102fcbb6e9752e",
+        "filesSha256": "9754676e757dad02cac955a8557abf0f7dfc0d8c61e56c76e0bba859991e9920",
         "type": "github-archive",
-        "url": "https://codeload.github.com/pcz98/winc-factorio/zip/00f39d30a893835ecb8f9ae0b3bd100d283fbb92"
+        "url": "https://codeload.github.com/pcz98/winc-factorio/zip/b1b91325fc4347f6b834e2cf0c826d4891c54b19"
       },
       "id": "pcz.factorio",
       "kind": "declarative",
@@ -2020,10 +2021,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "49c2af59d5b6cd4af9e1117874e45b33cab2d01536fcb6217804676093bec635",
+      "registrationSha256": "f97b2c97764ca79df5d4fa005965bd0bdf898ad87505697df6b19c05b3933b6b",
       "source": {
-        "commit": "00f39d30a893835ecb8f9ae0b3bd100d283fbb92",
-        "committedAt": "2026-12-30T23:56:03+08:00",
+        "commit": "b1b91325fc4347f6b834e2cf0c826d4891c54b19",
+        "committedAt": "2026-12-31T19:22:51+08:00",
         "official": false,
         "ownerId": "64082994",
         "path": "plugins/factorio",
@@ -2031,7 +2032,7 @@
         "url": "https://github.com/pcz98/winc-factorio"
       },
       "status": "active",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "winc": ">=0.3.1030"
     },
     {
@@ -2040,14 +2041,14 @@
         "viewers"
       ],
       "descriptions": {
-        "en-US": "Hover over SelectDB tables to see columns, types and comments. Click a line-end action to preview rows. Also query MySQL, MariaDB, PostgreSQL and SQLite read-only.",
-        "zh-CN": "悬停 SelectDB 表名查看字段、类型和注释，点击行尾预览数据。也支持只读查询 MySQL、MariaDB、PostgreSQL 和 SQLite。"
+        "en-US": "Switch between SelectDB, MySQL, MariaDB and PostgreSQL. Hover for schema and click to preview rows. Also browse SQLite read-only.",
+        "zh-CN": "在 SelectDB、MySQL、MariaDB 和 PostgreSQL 连接间切换。悬停表名看结构，点击行尾预览数据。另支持 SQLite 只读查询。"
       },
-      "detailSha256": "6ffa8163f3b43814577dea2f7c3a149a78d366b9898724c2e2e9adbbea81199a",
+      "detailSha256": "a5130846ed4c5ed8258e0d13c4942f9822743e62f448ae0969fcbad81384ec1c",
       "download": {
-        "filesSha256": "8eeffdc36aa37e69dd8afbb7edf24bbe3c967ad25ffa308355bb5b1177b92b76",
+        "filesSha256": "b817b1d97303d99600449057aabc2e40938110836e1231e9ab92f8c59d81c1dc",
         "type": "github-archive",
-        "url": "https://codeload.github.com/POCO1010/sqlquay-winc/zip/2fe5019fdea40d2b2073a4c5a177afca709eb76e"
+        "url": "https://codeload.github.com/POCO1010/sqlquay-winc/zip/8534e1439e843b2749ae3ab6e32bd26e6ee25433"
       },
       "id": "poco1010.sqlquay",
       "kind": "code",
@@ -2061,10 +2062,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "f80aad736e2e8eac1e0801e4565d08022b5478992839a9f0db9d3ee10f5c97c7",
+      "registrationSha256": "7af94024a512d23fbc7b8f839f9bfc83e51737fe9301b25a5a0d007672d9eb84",
       "source": {
-        "commit": "2fe5019fdea40d2b2073a4c5a177afca709eb76e",
-        "committedAt": "2026-12-31T10:18:10+08:00",
+        "commit": "8534e1439e843b2749ae3ab6e32bd26e6ee25433",
+        "committedAt": "2026-12-31T18:11:59+08:00",
         "official": false,
         "ownerId": "45227126",
         "path": "plugins/sqlquay",
@@ -2072,7 +2073,7 @@
         "url": "https://github.com/POCO1010/sqlquay-winc"
       },
       "status": "active",
-      "version": "0.1.2",
+      "version": "0.2.0",
       "winc": ">=0.4.0"
     },
     {
@@ -2334,6 +2335,47 @@
       "status": "active",
       "version": "0.1.1",
       "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
+        "languages",
+        "snippets"
+      ],
+      "descriptions": {
+        "en-US": "Verilog, SystemVerilog, VHDL, Verilog-AMS, and HDL constraints highlighting, completion, templates, preprocessor dimming, Ctags, linters, formatters, LSP, waveform viewer, testbench runner, and Doctor.",
+        "zh-CN": "Verilog、SystemVerilog、VHDL、Verilog-AMS 与约束文件语法高亮、自动补全、代码模板、预处理器非作用区域淡化、Ctags 导航、多 Linter/Formatter、LSP、波形查看、仿真与环境诊断。",
+        "zh-TW": "Verilog、SystemVerilog、VHDL、Verilog-AMS 與約束檔語法高亮、自動補全、程式碼模板、前處理器非作用區域淡化、Ctags 導覽、多 Linter/Formatter、LSP、波形檢視、模擬與環境診斷。"
+      },
+      "detailSha256": "be165c8b410b1b74910d4afa16950dac737767ca30742c921a4b37e513aa41ed",
+      "download": {
+        "filesSha256": "d3866afadbe2ca79e426da5c6a14a5480694cfc1ce8d44dfc480fa07a699f827",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/ShangYi7/winc-verilog-plugin/zip/968c0800905899676e095728169cf244aa0b925d"
+      },
+      "id": "shangyi7.verilog",
+      "kind": "code",
+      "names": {
+        "en-US": "verilog"
+      },
+      "permissions": [
+        "edit",
+        "file",
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "623e089c4bd086cf7e80f2a6188e87a5bd444c5dea5cf8f90c833610a6b4358a",
+      "source": {
+        "commit": "968c0800905899676e095728169cf244aa0b925d",
+        "committedAt": "2026-12-31T13:17:05+08:00",
+        "official": false,
+        "ownerId": "130765315",
+        "path": "plugins/verilog",
+        "repositoryId": "1518113718",
+        "url": "https://github.com/ShangYi7/winc-verilog-plugin"
+      },
+      "status": "active",
+      "version": "0.15.1",
+      "winc": ">=0.4.0,<0.5.0"
     },
     {
       "categories": [
@@ -4780,11 +4822,11 @@
         "en-US": "Unofficial LeetCode plugin for Winc with CN/Global support, explorer, solutions, and judging.",
         "zh-CN": "Winc 非官方力扣刷题插件，支持中/国际站、题库、题解与在线判题。"
       },
-      "detailSha256": "309975b691c1dbf85077eaec8fdb5befca3f059b5456bf9dc14e04a778f238e8",
+      "detailSha256": "e58a093caec3df23f985289730b49c4311bd9f829f39b8b574e4ec780a53717a",
       "download": {
-        "filesSha256": "e6a3fe5d17b23932195dbc0c1cc69878ae671979495dbe52224a9d0ca9b9b7df",
+        "filesSha256": "0c4920962f69ab344a9b5cad69c0ef7a807c40279312413e1058e80f18220023",
         "type": "github-archive",
-        "url": "https://codeload.github.com/YicenLab/winc-leetcode/zip/b074b5055840f76add44d3d9c3c5c8b33c726df5"
+        "url": "https://codeload.github.com/YicenLab/winc-leetcode/zip/f8a82eadff233f8cdc014b30a9c78bab40435bf8"
       },
       "id": "yicenlab.leetcode",
       "kind": "code",
@@ -4797,10 +4839,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "9463f7a0e1d6c57db3758a8b23fa07d8170553f8418d316a836b3f0e38009e22",
+      "registrationSha256": "d70238c6403c3703f66234a519243c61f85baaf57b7e2dc060ab6081ac8513ef",
       "source": {
-        "commit": "b074b5055840f76add44d3d9c3c5c8b33c726df5",
-        "committedAt": "2026-12-31T09:08:51+08:00",
+        "commit": "f8a82eadff233f8cdc014b30a9c78bab40435bf8",
+        "committedAt": "2026-12-31T19:17:41+08:00",
         "official": false,
         "ownerId": "30857339",
         "path": "plugins/leetcode",
@@ -4808,7 +4850,7 @@
         "url": "https://github.com/YicenLab/winc-leetcode"
       },
       "status": "active",
-      "version": "0.1.1",
+      "version": "0.1.3",
       "winc": ">=0.4.0"
     },
     {
@@ -4890,36 +4932,20 @@
       "status": "active",
       "version": "0.2.0",
       "winc": ">=0.4.0"
-    },
+    }
+  ],
+  "publishedAt": "2026-12-31T12:09:32+00:00",
+  "registryCommit": "e8887e3368d76f2b0c997a91bd7d7257cda0474e",
+  "schemaVersion": 1,
+  "tool": "winc-registry 1",
+  "withdrawn": [
     {
-      "categories": [
-        "tools"
-      ],
-      "descriptions": {
-        "en-US": "Back up Winc settings and installed plugins to WebDAV, and restore trusted snapshots.",
-        "zh-CN": "将 Winc 设置和已安装插件备份到 WebDAV，并从可信快照恢复。"
-      },
-      "detailSha256": "b4d35deb44754db17ef864b74c34bbcee99216717f953c7d9fc93c787d81799f",
       "download": {
         "filesSha256": "bda7a0a29582dd7d248633e06377fa4053e9cdb4b7ec14fbf2339ca3c6c60c6a",
         "type": "github-archive",
         "url": "https://codeload.github.com/Zitann/Winc-WebDAV/zip/278fe7743ca4b76220613cb8558d9107f0f85559"
       },
       "id": "zitann.webdav",
-      "kind": "declarative",
-      "names": {
-        "en-US": "WebDAV Sync",
-        "zh-CN": "WebDAV 同步"
-      },
-      "permissions": [
-        "process"
-      ],
-      "platforms": [
-        "windows",
-        "macos",
-        "linux"
-      ],
-      "registrationSha256": "41072c739017501c405c89ad6e36e829b046b68d3009d202ace3dc59698123c7",
       "source": {
         "commit": "278fe7743ca4b76220613cb8558d9107f0f85559",
         "committedAt": "2026-12-21T11:36:54+08:00",
@@ -4929,14 +4955,8 @@
         "repositoryId": "1505088733",
         "url": "https://github.com/Zitann/Winc-WebDAV"
       },
-      "status": "active",
-      "version": "1.0.0",
-      "winc": ">=0.3.978"
+      "status": "unlisted",
+      "version": "1.0.0"
     }
-  ],
-  "publishedAt": "2026-12-31T02:59:38+00:00",
-  "registryCommit": "e19d264eefb7a6071c182b50cb2ae1087bb9cf5b",
-  "schemaVersion": 1,
-  "tool": "winc-registry 1",
-  "withdrawn": []
+  ]
 }
