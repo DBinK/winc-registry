@@ -2,8 +2,8 @@ repository = "AshCove/winc-todo-plus"
 owner_id = 37875420
 repository_id = 1517872479
 path = "plugins/todo-plus"
-version = "0.3.2"
-commit = "901e6d6ca1a40d83fd29c6322322b22d4e609474"
+version = "0.4.0"
+commit = "6a38a686403f8bae95dc93c2fdff23df95cb0bee"
 
 [[authors]]
 name = "AshCove"
