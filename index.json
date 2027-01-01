@@ -350,6 +350,44 @@
     },
     {
       "categories": [
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Translate selected text with Google Translate, look up each word of a selection, copy it or replace the selection.",
+        "zh-CN": "使用 Google 翻译查看选区译文、逐词查询释义、复制译文或替换选区。"
+      },
+      "detailSha256": "30aafc96e6e823ea8deaf670a60b7047a064fd829a9cd9d7325e955571bd657f",
+      "download": {
+        "filesSha256": "024a56d0d25426ccc8d6aa2c74d4673a19323b44e0859215450594bc63275344",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/chinring7/winc-google-translate/zip/2f2a658d912af0a9b09da3386ab8648ab63cffd8"
+      },
+      "id": "chinring7.winc-google-translate",
+      "kind": "code",
+      "names": {
+        "en-US": "winc-google-translate",
+        "zh-CN": "winc-google-translate"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "06400a2983df8bd580b4850ab14b116dd254f1af9d3a242bb0ecec92730095fe",
+      "source": {
+        "commit": "2f2a658d912af0a9b09da3386ab8648ab63cffd8",
+        "committedAt": "2027-01-01T13:39:30+08:00",
+        "official": false,
+        "ownerId": "160372878",
+        "path": "plugins/winc-google-translate",
+        "repositoryId": "1519247185",
+        "url": "https://github.com/chinring7/winc-google-translate"
+      },
+      "status": "active",
+      "version": "1.3.8",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "themes"
       ],
       "descriptions": {
@@ -2047,25 +2085,26 @@
         "en-US": "Review changes and history, stage files, resolve conflicts, update and commit Subversion working copies in Winc.",
         "zh-CN": "在 Winc 中查看改动和日志、暂存文件、解决冲突、更新和提交 Subversion 工作副本。"
       },
-      "detailSha256": "1d0c0f9c68d6cd8140551b72b8fec15b3b1fdd2d3b177e9ee98f52a53d3e381c",
+      "detailSha256": "52c78fd3df6af9ae01f4c02d5193d5baf73b2fd9c631d8da0b0dc132db6923d3",
       "download": {
-        "filesSha256": "f57a2671a0e448fc2a563627e4e2711a50757b91cd17a49f719d42b47b347c21",
+        "filesSha256": "7b14fcb5083d1739c525c8e7b308d7d003452d98b5c11a926f12944563dd1152",
         "type": "github-archive",
-        "url": "https://codeload.github.com/lizhian/winc-svn-plugin/zip/4a18b216acdf8ac4e61020d46b17b3015ca545f9"
+        "url": "https://codeload.github.com/lizhian/winc-svn-plugin/zip/00a63bbea10bf9e0f8459acf3f048f3057b51f0a"
       },
       "id": "lizhian.svn",
-      "kind": "declarative",
+      "kind": "code",
       "names": {
         "en-US": "SVN"
       },
       "permissions": [
+        "file",
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "e36b16406ba7913244b387744853f30f996c350ce0745d72a852538a6bf42812",
+      "registrationSha256": "6917576e43e19e761c993fbbfe5896de88db003c8433fcf87b1d105c33ae47b0",
       "source": {
-        "commit": "4a18b216acdf8ac4e61020d46b17b3015ca545f9",
-        "committedAt": "2026-12-21T09:28:50+08:00",
+        "commit": "00a63bbea10bf9e0f8459acf3f048f3057b51f0a",
+        "committedAt": "2026-12-28T17:46:58+08:00",
         "official": false,
         "ownerId": "39126397",
         "path": "plugins/winc-svn-plugin",
@@ -2073,8 +2112,8 @@
         "url": "https://github.com/lizhian/winc-svn-plugin"
       },
       "status": "active",
-      "version": "1.3.2",
-      "winc": ">=0.3.798"
+      "version": "1.5.0",
+      "winc": ">=0.4.0"
     },
     {
       "categories": [
@@ -5649,8 +5688,8 @@
       "winc": ">=0.4.0"
     }
   ],
-  "publishedAt": "2027-01-01T05:55:14+00:00",
-  "registryCommit": "c3c61c3928a0e8f4acc2522219ee04d13fba6997",
+  "publishedAt": "2027-01-01T06:33:12+00:00",
+  "registryCommit": "7ef54d1a80d9b6909de7cb26feab54c2541e37b1",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": [
