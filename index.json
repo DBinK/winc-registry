@@ -167,13 +167,13 @@
         "snippets"
       ],
       "descriptions": {
-        "en-US": "Language support for Araba — highlighting, file icons and snippets work out of the box; araba-lsp, commands and debugger need the araba binaries, which are not publicly available yet"
+        "en-US": "Language support for Araba — highlighting, file icons and snippets work out of the box; araba-lsp, commands and debugger use the araba binaries from avm (the Araba Version Manager shims in ~/.avm/bin), a project-local .araba/toolchain, or ./arabaw"
       },
-      "detailSha256": "f7327c080cce1dad17d8c84d7446232e37879dd60df4d45a75c7f9e22044c885",
+      "detailSha256": "1bc990280d05a3132d4c6b0acc0b5f18e7b51a1a1184bd754284065e26503b10",
       "download": {
-        "filesSha256": "e4186c2c2eb447ff475d1fef5f49f32fa98de57516af1226116343cf2d2cf4ec",
+        "filesSha256": "8477a65871b5dcad5832dc948c2e3e4856337b98391ff34241d22942f646d31c",
         "type": "github-archive",
-        "url": "https://codeload.github.com/SOG-web/araba-winc-plugin/zip/3b12ca976d7d3c0dfa598abb3f37871452a2d4d5"
+        "url": "https://codeload.github.com/ROU-Technology/araba-winc-plugin/zip/fc65f64e05af1aa804446c5b2818c72dd7a879a2"
       },
       "id": "araba.lang",
       "kind": "declarative",
@@ -184,18 +184,18 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "6de247f89a220f05b5451094c382fa37439a5ded6ab064c2aa2e872a7fef5f56",
+      "registrationSha256": "a51d4b534ac68fdab05a349ebbf276263eeaad4846d982e90df0f11ef90a9187",
       "source": {
-        "commit": "3b12ca976d7d3c0dfa598abb3f37871452a2d4d5",
-        "committedAt": "2026-12-27T18:15:12+01:00",
+        "commit": "fc65f64e05af1aa804446c5b2818c72dd7a879a2",
+        "committedAt": "2026-12-31T17:19:18+01:00",
         "official": false,
-        "ownerId": "61606062",
+        "ownerId": "74458474",
         "path": "plugins/araba-lang",
         "repositoryId": "1509353257",
-        "url": "https://github.com/SOG-web/araba-winc-plugin"
+        "url": "https://github.com/ROU-Technology/araba-winc-plugin"
       },
       "status": "active",
-      "version": "0.3.2",
+      "version": "0.4.0",
       "winc": ">=0.3.978"
     },
     {
@@ -1561,11 +1561,11 @@
       "descriptions": {
         "en-US": "通用 CMake 工具栏（结束、构建运行、清理、配置），构建参数通过插件设置配置，按钮零弹窗在集成终端实时执行并同步问题面板。"
       },
-      "detailSha256": "4cf5189b8d4eca671846567b11ff459f766a4d2b9936371b19fd8df670c35025",
+      "detailSha256": "4d76c42fb42ac47a6c1f4691c93089aff85ee24c33798adebc7c185f4a5ff211",
       "download": {
-        "filesSha256": "569ccd4f2fb8afa969daace9caf929ec2653313ea25a0125fb72c2d546548791",
+        "filesSha256": "9f38531337fa79ec00c4a8d094a53fdac4647182f22e286f68cf5e159cf1d5b0",
         "type": "github-archive",
-        "url": "https://codeload.github.com/JFly-tk/winc-plugin-cmake-build-bar/zip/f784d35784f1e7b6695877a33c8fc14f82c5feab"
+        "url": "https://codeload.github.com/JFly-tk/winc-plugin-cmake-build-bar/zip/4315690e929b946bb46b07cb16830a0453cdea58"
       },
       "id": "jfly-tk.cmake-build-bar",
       "kind": "declarative",
@@ -1578,10 +1578,10 @@
       "platforms": [
         "windows"
       ],
-      "registrationSha256": "12681b01820739e972a3e16d5498b993855ab15d2955a9ff02c8724962e4de43",
+      "registrationSha256": "c41a1ba1227c6b871568d61a8f83ddf6dc79c95b9531b8df82771b400b980d0f",
       "source": {
-        "commit": "f784d35784f1e7b6695877a33c8fc14f82c5feab",
-        "committedAt": "2026-12-31T10:56:10+08:00",
+        "commit": "4315690e929b946bb46b07cb16830a0453cdea58",
+        "committedAt": "2027-01-01T09:29:58+08:00",
         "official": false,
         "ownerId": "221001206",
         "path": "plugins/cmake-build-bar",
@@ -1589,7 +1589,7 @@
         "url": "https://github.com/JFly-tk/winc-plugin-cmake-build-bar"
       },
       "status": "active",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "winc": ">=0.4.0"
     },
     {
@@ -2545,6 +2545,128 @@
     },
     {
       "categories": [
+        "snippets",
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "在 Winc 侧栏中通过 GitHub 登录，浏览、搜索和编辑 GitHub Gist。"
+      },
+      "detailSha256": "990d5afba553c053a69c2718ee344f321b48666c6c4118633b019be04d36c2e3",
+      "download": {
+        "filesSha256": "61c8264fbe29a1a480de41942f8d4ebcb793510eac9fae2df86ac221fa2b5bdf",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/qianfanguojin/WincGists/zip/eecceeb92c5bc2d77ebc12e750a86487b139ba01"
+      },
+      "id": "qianfanguojin.wincgists",
+      "kind": "code",
+      "names": {
+        "en-US": "WincGists"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "registrationSha256": "0bbce8f3c04c93abe99d7a125d6c1d589dcac551855dcf68ed6c21ea179a6040",
+      "source": {
+        "commit": "eecceeb92c5bc2d77ebc12e750a86487b139ba01",
+        "committedAt": "2027-01-01T01:21:04+08:00",
+        "official": false,
+        "ownerId": "41330843",
+        "path": "plugins/wincgists",
+        "repositoryId": "1510485155",
+        "url": "https://github.com/qianfanguojin/WincGists"
+      },
+      "status": "active",
+      "version": "0.3.2",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Right-click selected text to translate it to Chinese or English: translations up to 200 characters open in a popup, longer ones open in a new document. Uses keyless MyMemory by default, or switch to Azure Translator with your own API key.",
+        "zh-CN": "选中文本后右键翻译为中文或英文：译文在 200 字符以内以弹窗显示，超过则打开新文档。默认使用免密钥的 MyMemory，也可切换为 Azure Translator（需填写自己的 API Key）。"
+      },
+      "detailSha256": "0b4bd7811f7d0a1b70d5b5c81e775faf2520604ca617efa07ee86b7209e43a02",
+      "download": {
+        "filesSha256": "6e903e3bf90d08f3728c327f4535438b863e20cde1a895b09a6e980826b42e7a",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/jtf-1998/winc_translation/zip/7a7e60d120a8148dc2e957b50d542a6ca76afea7"
+      },
+      "id": "qili1998.text-translate",
+      "kind": "declarative",
+      "names": {
+        "en-US": "Text Translate",
+        "zh-CN": "文本翻译"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "linux",
+        "macos"
+      ],
+      "registrationSha256": "97dceb0676a75b290b0721c3f772674bca034c9c8bf9c65006edd8d8801772d9",
+      "source": {
+        "commit": "7a7e60d120a8148dc2e957b50d542a6ca76afea7",
+        "committedAt": "2027-01-01T08:52:16+08:00",
+        "official": false,
+        "ownerId": "64255045",
+        "path": "plugins/text-translate",
+        "repositoryId": "1519400826",
+        "url": "https://github.com/jtf-1998/winc_translation"
+      },
+      "status": "active",
+      "version": "0.1.6",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
+        "source-control"
+      ],
+      "descriptions": {
+        "en-US": "从文件树、编辑器或命令面板打开 TortoiseSVN，更新、提交、比较差异和查看日志。"
+      },
+      "detailSha256": "08814cf8a4350549cf57cc37b58e090d46b6e6b906378c06b7195d9457a9c14b",
+      "download": {
+        "filesSha256": "f6c148b304634f87a7f9610b54468e846ac20d8f6f539b27e75f3791f54e1d7c",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/Re-dorn/winc-tortoisesvn/zip/91dc2b3e6cddbbe35cd43ee00d013da1b44d3aa7"
+      },
+      "id": "re-dorn.tortoisesvn",
+      "kind": "code",
+      "names": {
+        "en-US": "TortoiseSVN"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "registrationSha256": "b2151c718477a3f1afb5e12d5018666b3d1a7fe1588feb68edebf4b2a0443014",
+      "source": {
+        "commit": "91dc2b3e6cddbbe35cd43ee00d013da1b44d3aa7",
+        "committedAt": "2027-01-01T02:23:59+08:00",
+        "official": false,
+        "ownerId": "53510907",
+        "path": "plugins/tortoisesvn",
+        "repositoryId": "1519163708",
+        "url": "https://github.com/Re-dorn/winc-tortoisesvn"
+      },
+      "status": "active",
+      "version": "1.2.1",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "languages",
         "snippets"
       ],
@@ -2851,13 +2973,13 @@
       "descriptions": {
         "en-US": "Verilog, SystemVerilog, VHDL, Verilog-AMS, and HDL constraints highlighting, completion, templates, preprocessor dimming, Ctags, linters, formatters, LSP, waveform viewer, testbench runner, and Doctor.",
         "zh-CN": "Verilog、SystemVerilog、VHDL、Verilog-AMS 与约束文件语法高亮、自动补全、代码模板、预处理器非作用区域淡化、Ctags 导航、多 Linter/Formatter、LSP、波形查看、仿真与环境诊断。",
-        "zh-TW": "Verilog、SystemVerilog、VHDL、Verilog-AMS 與約束檔語法高亮、自動補全、程式碼模板、前處理器非作用區域淡化、Ctags 導覽、多 Linter/Formatter、LSP、波形檢視、模擬與環境診斷。"
+        "zh-TW": "支援 Verilog、SystemVerilog、VHDL、Verilog-AMS 與約束檔的語法醒目標示、自動補全、程式碼範本、Ctags 導覽、語法檢查、格式化、語言伺服器、波形檢視、模擬與環境診斷。"
       },
-      "detailSha256": "be165c8b410b1b74910d4afa16950dac737767ca30742c921a4b37e513aa41ed",
+      "detailSha256": "36cb8265691b91edad05d302f18700e14c6fa8858a86c4232407c31738ca50d5",
       "download": {
-        "filesSha256": "d3866afadbe2ca79e426da5c6a14a5480694cfc1ce8d44dfc480fa07a699f827",
+        "filesSha256": "891773e7ffd677b50f45adbd77878bc5160a555807329693bd1ad5da15ff8c3e",
         "type": "github-archive",
-        "url": "https://codeload.github.com/ShangYi7/winc-verilog-plugin/zip/968c0800905899676e095728169cf244aa0b925d"
+        "url": "https://codeload.github.com/ShangYi7/winc-verilog-plugin/zip/4da663600341246dfaece25129a36cd8b97bfd01"
       },
       "id": "shangyi7.verilog",
       "kind": "code",
@@ -2870,10 +2992,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "623e089c4bd086cf7e80f2a6188e87a5bd444c5dea5cf8f90c833610a6b4358a",
+      "registrationSha256": "c9c877586b58a08afa59dfa0bc36e62c759b7ef3f449f11b1deb3677fd231bc9",
       "source": {
-        "commit": "968c0800905899676e095728169cf244aa0b925d",
-        "committedAt": "2026-12-31T13:17:05+08:00",
+        "commit": "4da663600341246dfaece25129a36cd8b97bfd01",
+        "committedAt": "2027-01-01T00:01:29+08:00",
         "official": false,
         "ownerId": "130765315",
         "path": "plugins/verilog",
@@ -2881,7 +3003,7 @@
         "url": "https://github.com/ShangYi7/winc-verilog-plugin"
       },
       "status": "active",
-      "version": "0.15.1",
+      "version": "0.15.3",
       "winc": ">=0.4.0,<0.5.0"
     },
     {
@@ -5206,6 +5328,49 @@
         "tools"
       ],
       "descriptions": {
+        "en-US": "Language-agnostic word completion from open documents with first-character anchored subsequence matching.",
+        "zh-CN": "基于已打开文档的语言无关单词补全，使用首字符锚定的有序子序列匹配。"
+      },
+      "detailSha256": "30b3d76add5f35e747f81b44b179bf4e1bdea5c6e6d72a30b9a4dfe056ecc205",
+      "download": {
+        "filesSha256": "fb46383e1c91753a93999c261e50bbc5af5ea7124f63516218890f75b19e8765",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/wzdnzd/winc-plugins/zip/24bfec121665a86c5f747ee697ae3bd763172440"
+      },
+      "id": "wzdnzd.text-autocomplete",
+      "kind": "code",
+      "names": {
+        "en-US": "Text Autocomplete",
+        "zh-CN": "Text Autocomplete"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "registrationSha256": "e02073f5657161ad420dea83a3ff0140d29149c9166c0447fa3c57e1bcc994e8",
+      "source": {
+        "commit": "24bfec121665a86c5f747ee697ae3bd763172440",
+        "committedAt": "2027-01-01T00:00:30Z",
+        "official": false,
+        "ownerId": "8565764",
+        "path": "plugins/text-autocomplete",
+        "repositoryId": "1520020473",
+        "url": "https://github.com/wzdnzd/winc-plugins"
+      },
+      "status": "active",
+      "version": "0.1.0",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "descriptions": {
         "en-US": "A Python Qt development toolbox for Winc on Windows. Use the selected PySide2 or PySide6 environment to compile UI and QRC files on save, build Qt files in batches, edit forms in Qt Designer with save synchronization, preview forms live, generate form templates, and extract, update, compile, or edit Qt translations in Linguist.",
         "zh-CN": "面向 Windows 的 Winc Python Qt 开发工具箱。支持 PySide2/PySide6 环境选择、UI 与 QRC 自动编译、项目批量编译、Qt Designer 编辑与保存联动、实时界面预览、界面模板生成，以及 Qt 翻译提取、更新、编译和 Linguist 编辑。"
       },
@@ -5441,8 +5606,8 @@
       "winc": ">=0.4.0"
     }
   ],
-  "publishedAt": "2026-12-31T21:52:54+00:00",
-  "registryCommit": "330872b96b36f4ea5dc4292b65f6cceb04d73082",
+  "publishedAt": "2027-01-01T03:51:06+00:00",
+  "registryCommit": "b657b08714d485f1beb3269903e446df180fdae9",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": [
