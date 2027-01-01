@@ -1,9 +1,9 @@
-﻿repository = "DBinK/winc-omnidiff"
+repository = "DBinK/winc-omnidiff"
 owner_id = 21201676
 repository_id = 1520672735
 path = "plugins/omnidiff"
 version = "0.1.0"
-commit = "37fc751d091c5b347243ed51d08268bca7167daa"
+commit = "02404ae7136bcdc75d642f19981d51af24601f17"
 
 [[authors]]
 name = "DBinK"
