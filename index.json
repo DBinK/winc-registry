@@ -1784,13 +1784,13 @@
         "ai"
       ],
       "descriptions": {
-        "en-US": "按 Codex 回合查看差异、恢复文件或撤销恢复。每次打开项目后，请先点一次时间线开始记录。"
+        "en-US": "按 Codex 对话查看 apply_patch 的文件差异，支持单文件和整回合恢复。从 0.1.3 升级后，请在时间线设置中启用 MCP 并重新信任 Hook。"
       },
-      "detailSha256": "b8f064facc8b81164537d17093b20cc610990fc7eeb23b82590263490d72bf84",
+      "detailSha256": "2fe2ddca615c233543539b980e0cf9ca2fd6278fdead9d5218d5f2721cf828e3",
       "download": {
-        "filesSha256": "a83154f2ff0c1f038157c9362b374572f437c307aa42b5879a9b2a5833166456",
+        "filesSha256": "8c9fd87c60c91cfaf839321af55060a651708714a4af89665cbc037a58c3afda",
         "type": "github-archive",
-        "url": "https://codeload.github.com/qiukangsong1992-sketch/edit-timeline-winc/zip/fa70cf83dc4e36c78f2e762bde9f7538fc2d162a"
+        "url": "https://codeload.github.com/qiukangsong1992-sketch/edit-timeline-winc/zip/6ecb077d99a0b0a87a83ef954445f9686af34c06"
       },
       "id": "karson1992.edit-timeline",
       "kind": "code",
@@ -1804,10 +1804,10 @@
       "platforms": [
         "windows"
       ],
-      "registrationSha256": "b0c2088635651041d60d4f6f9ab206532cc1cdab72297510a57a685e5e634e43",
+      "registrationSha256": "004d2e01d275a760fe764a326d4a2b0b56e8f35b051b4fe11cfc38df7e92e39d",
       "source": {
-        "commit": "fa70cf83dc4e36c78f2e762bde9f7538fc2d162a",
-        "committedAt": "2026-12-30T14:01:46+08:00",
+        "commit": "6ecb077d99a0b0a87a83ef954445f9686af34c06",
+        "committedAt": "2027-01-01T13:29:34+08:00",
         "official": false,
         "ownerId": "278322017",
         "path": "plugins/timeline",
@@ -1815,7 +1815,7 @@
         "url": "https://github.com/qiukangsong1992-sketch/edit-timeline-winc"
       },
       "status": "active",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "winc": ">=0.4.0"
     },
     {
@@ -2348,6 +2348,49 @@
       "status": "active",
       "version": "0.0.1",
       "winc": ">=0.4.0,<0.5.0"
+    },
+    {
+      "categories": [
+        "languages",
+        "snippets",
+        "formatters"
+      ],
+      "descriptions": {
+        "en-US": "Highlight, format, check and run .ime scripts with snippet support.",
+        "zh-CN": "为 .ime 脚本提供语法高亮、代码片段、文档和选区格式化、编译检查和运行命令。"
+      },
+      "detailSha256": "dfebfd32bee88b20433ac66fb6d367a05657fa90980740e01a67aa885054a0eb",
+      "download": {
+        "filesSha256": "b480dab5d5303876c5e1151dba5eb35da235c062e287e17802ef64773cccc5df",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/zaoangod/winc-plugin-oime-script/zip/1951327b24ebdb6f351d267bf8703c91749502ea"
+      },
+      "id": "oime.script",
+      "kind": "code",
+      "names": {
+        "en-US": "Oime Script"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux"
+      ],
+      "registrationSha256": "fba52a7e4247974cc88723d63c797d6fec5a5b4b403cc83109d246acbeceea80",
+      "source": {
+        "commit": "1951327b24ebdb6f351d267bf8703c91749502ea",
+        "committedAt": "2027-01-01T03:43:54Z",
+        "official": false,
+        "ownerId": "15064137",
+        "path": "plugins/oime-script",
+        "repositoryId": "1519648026",
+        "url": "https://github.com/zaoangod/winc-plugin-oime-script"
+      },
+      "status": "active",
+      "version": "0.0.1",
+      "winc": ">=0.4.0"
     },
     {
       "descriptions": {
@@ -5606,8 +5649,8 @@
       "winc": ">=0.4.0"
     }
   ],
-  "publishedAt": "2027-01-01T03:51:06+00:00",
-  "registryCommit": "b657b08714d485f1beb3269903e446df180fdae9",
+  "publishedAt": "2027-01-01T05:55:14+00:00",
+  "registryCommit": "c3c61c3928a0e8f4acc2522219ee04d13fba6997",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": [
