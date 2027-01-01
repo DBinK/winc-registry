@@ -657,7 +657,8 @@
                     "branch",
                     "tag",
                     "stash",
-                    "repository"
+                    "repository",
+                    "terminal"
                   ]
                 }
               }
@@ -689,7 +690,9 @@
                 "enum": [
                   "tabBar",
                   "statusBar",
-                  "toolbar"
+                  "toolbar",
+                  "sidebar",
+                  "gitCommit"
                 ]
               },
               "icon": {
