@@ -1,0 +1,4 @@
+repository = "DEEIX-AI/winc-plugins"
+path = "plugins/data-files"
+version = "1.0.0"
+commit = "36f1775bc069a4c832bc5df2f4ec3abd98965ae6"

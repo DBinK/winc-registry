@@ -1,0 +1,4 @@
+repository = "DEEIX-AI/winc-plugins"
+path = "plugins/qml"
+version = "1.0.0"
+commit = "e791885ce444e6ea05783ce8556cc3d7008e9e1e"

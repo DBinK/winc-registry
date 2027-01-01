@@ -4,7 +4,7 @@ English · [简体中文](CONTRIBUTING.zh-CN.md) · [Home](../README.md)
 
 ## First registration
 
-1. Put `plugin.json`, `README.md`, `LICENSE` and all referenced files in `plugins/<directory>/` in a public GitHub repository. Use the [v1 declarative manifest](../docs/plugins/README.md).
+1. Put `plugin.json`, `README.md`, `LICENSE` and all referenced files in `plugins/<directory>/` in a public GitHub repository. Use the [v1 manifest](../docs/plugins/README.md). Code plugins also follow the [code plugin rules](../docs/plugins/README.md#code-plugins).
 2. Merge the plugin into the default branch and copy the full commit SHA.
 3. Open one PR per plugin in this repository. Add `plugins/<id>.toml` and link the upstream commit. Describe the commands, permissions and tools the plugin needs.
 
@@ -39,6 +39,12 @@ gh api repos/OWNER/REPO --jq '{repository: .full_name, owner_id: .owner.id, repo
 name = "Example Tools"
 github = "example"
 ```
+
+## Plugin categories
+
+Set `categories` in the upstream `plugin.json`. Choose one or more distinct [categories](../schemas/plugin.schema.json#L828). Maintain official plugin categories upstream.
+
+If a community manifest omits categories or provides an empty list, add a fallback such as `categories = ["languages", "snippets"]` before any TOML tables. Keep the version and commit unchanged for category-only registration edits. Once the manifest provides a non-empty list, the index uses it and you can remove the fallback. Review reports flag registrations that still lack categories.
 
 ## Updates
 

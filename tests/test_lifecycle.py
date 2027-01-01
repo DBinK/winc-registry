@@ -69,7 +69,7 @@ class LifecycleTests(unittest.TestCase):
             "repository": "DEEIX-AI/winc-plugins",
             "path": "plugins/example",
         }
-        lines, errors = review.compare({"acme.example": old}, {})
+        lines, _, errors = review.compare({"acme.example": old}, {})
         self.assertFalse(errors)
         self.assertTrue(any("Removal" in line for line in lines))
 
@@ -93,7 +93,7 @@ class LifecycleTests(unittest.TestCase):
                 "from_repository_id": 20,
             },
         }
-        rows, errors = community.compare({"acme.example": old}, {"acme.example": new})
+        rows, _, errors = community.compare({"acme.example": old}, {"acme.example": new})
         self.assertFalse(errors)
         self.assertIn("Status active → deprecated", rows[0])
         self.assertIn("Replacement `acme.next`", rows[0])

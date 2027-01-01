@@ -9,6 +9,7 @@ from semver import Version
 from . import ROOT, hidden
 from .build import catalog_entry, extract_archive
 from .github import request
+from .manifest import parse_manifest, program_rows
 
 ENV = {
     "PATH": os.defpath,
@@ -48,11 +49,15 @@ def verify_identity(info, reg):
     return branch
 
 
+def cache_path(reg):
+    return ROOT / ".cache/repositories" / hashlib.sha256(reg["repository"].encode()).hexdigest()
+
+
 def open_repository(reg):
     info, _ = request(reg["repository"], "")
     branch = verify_identity(info, reg)
     url = "https://github.com/" + reg["repository"] + ".git"
-    cache = ROOT / ".cache/repositories" / hashlib.sha256(reg["repository"].encode()).hexdigest()
+    cache = cache_path(reg)
     cache.parent.mkdir(parents=True, exist_ok=True)
     if not cache.exists():
         command("clone", "--bare", "--", url, cache)
@@ -100,8 +105,21 @@ def prepare(entries, directory, work, *, stage=None):
     return items
 
 
+def programs_changed(plugin, old, new):
+    cache = cache_path(new)
+
+    def manifest(reg):
+        return parse_manifest(git(cache, "show", f"{reg['commit']}:{reg['path']}/plugin.json"))
+
+    try:
+        previous = manifest(old) if old else {}
+    except subprocess.CalledProcessError:
+        previous = {}
+    return program_rows(plugin, previous, manifest(new))
+
+
 def compare(before, after):
-    rows, errors = [], []
+    rows, programs, errors = [], [], []
     for plugin in sorted(before.keys() | after.keys()):
         old, new = before.get(plugin), after.get(plugin)
         if old == new:
@@ -124,14 +142,14 @@ def compare(before, after):
                 notes.append("Repository renamed, verify identity")
             if old.get("authors") != new.get("authors"):
                 notes.append("Credits")
+            if old.get("categories") != new.get("categories"):
+                notes.append("Fallback categories")
             if old["path"] != new["path"]:
                 notes.append("Source directory")
             if (old["commit"] != new["commit"] or old["path"] != new["path"]) and not hidden(new):
                 unchanged_move = False
                 if old["repository_id"] == new["repository_id"]:
-                    cache = (
-                        ROOT / ".cache/repositories" / hashlib.sha256(reg["repository"].encode()).hexdigest()
-                    )
+                    cache = cache_path(reg)
                     old_tree = old["commit"] + ":" + old["path"]
                     new_tree = new["commit"] + ":" + new["path"]
                     unchanged_move = (
@@ -141,6 +159,10 @@ def compare(before, after):
                     )
                 if Version.parse(new["version"]) <= Version.parse(old["version"]) and not unchanged_move:
                     errors.append(plugin + " — Source changes require a higher version")
+        moved = old is None or new and any(old[key] != new[key] for key in ("commit", "path"))
+        if moved and not hidden(new) and (changed := programs_changed(plugin, old, new)):
+            notes.append("Prebuilt programs")
+            programs.extend(changed)
         if old and new and old["repository_id"] == new["repository_id"] and old["commit"] != new["commit"]:
             url += "/compare/" + old["commit"] + ".." + new["commit"]
         else:
@@ -148,4 +170,4 @@ def compare(before, after):
         rows.append(
             f"| [`{plugin}`]({url}) | {old['version'] if old else '—'} | {new['version'] if new else '—'} | {' · '.join(notes)} |"
         )
-    return rows, errors
+    return rows, programs, errors

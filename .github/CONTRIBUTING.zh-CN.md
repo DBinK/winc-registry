@@ -4,7 +4,7 @@
 
 ## 首次收录
 
-1. 在公开的 GitHub 仓库中，将 `plugin.json`、`README.md`、`LICENSE` 和所有引用文件放在 `plugins/<目录名>/` 下。清单遵循 [v1 声明式插件规范](../docs/plugins/README.zh-CN.md)。
+1. 在公开的 GitHub 仓库中，将 `plugin.json`、`README.md`、`LICENSE` 和所有引用文件放在 `plugins/<目录名>/` 下。清单遵循 [v1 插件规范](../docs/plugins/README.zh-CN.md)。代码插件还须遵守[代码插件规则](../docs/plugins/README.zh-CN.md#代码插件)。
 2. 将插件合入默认分支，复制完整提交 SHA。
 3. 在本仓库为每个插件单独提交一个 PR，新增 `plugins/<id>.toml`，附上上游提交链接，说明插件运行的命令、申请的权限和依赖的工具。
 
@@ -39,6 +39,12 @@ gh api repos/OWNER/REPO --jq '{repository: .full_name, owner_id: .owner.id, repo
 name = "Example Tools"
 github = "example"
 ```
+
+## 插件分类
+
+在上游 `plugin.json` 中填写 `categories`，可以选择多个不同的[分类](../schemas/plugin.schema.json#L828)。官方插件在上游维护分类。
+
+社区插件的清单没有分类或分类为空时，可以在注册文件所有表之前添加备选分类，例如 `categories = ["languages", "snippets"]`。仅修改备选分类时保持版本和提交不变。上游提供非空分类后，索引自动采用上游列表，可以移除备选字段。两处均无分类时，审核报告会提示补充。
 
 ## 版本更新
 

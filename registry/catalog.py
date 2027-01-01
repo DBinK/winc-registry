@@ -88,20 +88,29 @@ def validate_references(manifest, files, locales):
         ):
             raise ValueError(f"Invalid locale table — {locale}")
 
-    contributes = manifest.get("contributes", {})
-    paths = []
-    for kind in ("themes", "grammarFragments"):
-        paths.extend(contributes.get(kind, []))
-    paths.extend(item["path"] for item in contributes.get("snippets", []))
-    paths.extend(
-        item["icon"]
-        for item in contributes.get("buttons", [])
-        if "icon" in item and not item["icon"].startswith("winc:")
-    )
-    for path in paths:
+    def referenced(path):
         validate_files({path: None})
         if path not in files:
             raise ValueError(f"Missing referenced file — {path}")
+        return files[path]
+
+    contributes = manifest.get("contributes", {})
+    for kind in ("themes", "grammarFragments"):
+        for path in contributes.get(kind, []):
+            referenced(path)
+    for item in contributes.get("snippets", []):
+        referenced(item["path"])
+    for kind in ("fileIcons", "directoryIcons"):
+        for item in contributes.get(kind, []):
+            referenced(item["icon"])
+    for kind in ("buttons", "pages", "agentIcons"):
+        for item in contributes.get(kind, []):
+            icon = item.get("icon")
+            if icon is None or icon.startswith("winc:"):
+                continue
+            data = referenced(icon)
+            if kind == "agentIcons" and len(data) > 16 * 1024:
+                raise ValueError(f"Oversized agent icon — {icon}")
     for item in contributes.get("localizations", []):
         path = item["path"]
         validate_files({path: None})
@@ -138,7 +147,8 @@ def describe(registration, files, committed_at):
         raise ValueError("Invalid embedded registration")
     validate_files(files)
     manifest = parse_manifest(files["plugin.json"])
-    validate_manifest(manifest)
+    official = reg["repository"] == REPOSITORY
+    validate_manifest(manifest, repository=reg["repository"])
     if (
         manifest["version"] != reg["version"]
         or not PLUGIN_ID.fullmatch(manifest["id"])
@@ -148,7 +158,6 @@ def describe(registration, files, committed_at):
     kind = manifest["type"]
     if datetime.fromisoformat(committed_at).tzinfo is None:
         raise ValueError("Missing commit timezone")
-    official = reg["repository"] == REPOSITORY
     source = {
         "ownerId": str(OWNER_ID if official else reg["owner_id"]),
         "repositoryId": str(REPOSITORY_ID if official else reg["repository_id"]),
@@ -198,6 +207,9 @@ def describe(registration, files, committed_at):
         "files": {name: sha(content) for name, content in files.items()},
     }
     raw = encode(details)
+    categories = manifest.get("categories")
+    if not categories and "categories" in reg:
+        categories = reg["categories"]
     item = {
         **policy(reg),
         "registrationSha256": sha(registration.encode()),
@@ -207,6 +219,7 @@ def describe(registration, files, committed_at):
         "names": localize(manifest["name"], locales),
         "descriptions": localize(manifest.get("description", ""), locales),
         "platforms": manifest.get("platforms", []),
+        **({"categories": categories} if categories is not None else {}),
         "permissions": sorted(
             {p if isinstance(p, str) else p["kind"] for p in manifest.get("permissions", [])}
         ),
@@ -359,4 +372,9 @@ def verify(root, expected=None, *, historical=False, reused=None):
             replacement not in published_entries or published_entries[replacement].get("status") != "active"
         ):
             raise ValueError("The replacement plugin must be active")
+        if replacement and (
+            published_entries[replacement]["kind"] == "code"
+            and not published_entries[replacement]["source"]["official"]
+        ):
+            raise ValueError("The replacement cannot be a community code plugin")
     return digest, index

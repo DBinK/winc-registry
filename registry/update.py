@@ -109,6 +109,7 @@ def plan(entries, head, latest, issues, pending):
 
 
 REVIEW_LABELS_ZH = {
+    "Main program": "主程序",
     "Permissions": "权限",
     "Dependencies": "外部依赖",
     "Platforms": "支持平台",
@@ -117,7 +118,6 @@ REVIEW_LABELS_ZH = {
     "Other manifest fields": "其他清单字段",
     "Scripts or other files": "脚本或其他文件",
     "Pre-release": "预发布版本",
-    "Unsupported main entry": "不支持的主入口",
 }
 
 
