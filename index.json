@@ -316,6 +316,46 @@
     },
     {
       "categories": [
+        "viewers",
+        "tools"
+      ],
+      "descriptions": {
+        "en-US": "Edit binary files with a hexadecimal and ASCII view, undo, redo, clipboard and ranged saves.",
+        "zh-CN": "以十六进制和 ASCII 双栏视图编辑二进制文件，支持撤销、重做、剪贴板与按范围保存。"
+      },
+      "detailSha256": "f4078de06bdc33978eabbbfaf8fc48d8db465fd13f1c603260ac80ef100bbc96",
+      "download": {
+        "filesSha256": "5d5fef313c642be1b989f5c9b7264bae9881d4185543884dd7a33849488c1719",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/cainiao1992/winc-hexeditor/zip/3eac914e13ecdfaa2287bc8d30d19e0b8a47e159"
+      },
+      "id": "cainiao1992.hexeditor",
+      "kind": "code",
+      "names": {
+        "en-US": "Hex Editor",
+        "zh-CN": "Hex Editor"
+      },
+      "permissions": [
+        "file",
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "d9d5a2d4f44f3b25c9c51d5b63afc6a66a0889b6455977e3e00a727d8291c3c1",
+      "source": {
+        "commit": "3eac914e13ecdfaa2287bc8d30d19e0b8a47e159",
+        "committedAt": "2026-12-30T14:52:56Z",
+        "official": false,
+        "ownerId": "18435004",
+        "path": "plugins/hexeditor",
+        "repositoryId": "1517047133",
+        "url": "https://github.com/cainiao1992/winc-hexeditor"
+      },
+      "status": "active",
+      "version": "0.2.3",
+      "winc": ">=0.4.1"
+    },
+    {
+      "categories": [
         "themes"
       ],
       "descriptions": {
@@ -3198,6 +3238,44 @@
     },
     {
       "categories": [
+        "ai"
+      ],
+      "descriptions": {
+        "en-US": "使用 GitHub Copilot 官方语言服务器提供灰色行内补全和下一处编辑建议。"
+      },
+      "detailSha256": "c42b3ebd61350b90d14558e1adac5783409f626431f5cc57a0d8f8a230bae31e",
+      "download": {
+        "filesSha256": "bb3fe1d09b2251a33e0beab73a8493b5b2fdc4c5c29ba4238cf5019830184940",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/tianjinsa/winc-copilot/zip/5be6f2f57a6d22b63b6eb6eb2c0664986f30bb54"
+      },
+      "id": "tianjinsa.copilot-suggestions",
+      "kind": "code",
+      "names": {
+        "en-US": "Copilot Suggestions"
+      },
+      "permissions": [
+        "edit",
+        "file",
+        "process"
+      ],
+      "platforms": [],
+      "registrationSha256": "76c743381e3a74ee6245567fd838c7183870c5f4541c9434d784dbdcbad3400a",
+      "source": {
+        "commit": "5be6f2f57a6d22b63b6eb6eb2c0664986f30bb54",
+        "committedAt": "2026-12-31T16:05:37Z",
+        "official": false,
+        "ownerId": "107697707",
+        "path": "plugins/copilot-suggestions",
+        "repositoryId": "1519533604",
+        "url": "https://github.com/tianjinsa/winc-copilot"
+      },
+      "status": "active",
+      "version": "1.1.1",
+      "winc": ">=0.4.390"
+    },
+    {
+      "categories": [
         "tools"
       ],
       "descriptions": {
@@ -5688,8 +5766,8 @@
       "winc": ">=0.4.0"
     }
   ],
-  "publishedAt": "2027-01-01T06:33:12+00:00",
-  "registryCommit": "7ef54d1a80d9b6909de7cb26feab54c2541e37b1",
+  "publishedAt": "2027-01-01T06:35:19+00:00",
+  "registryCommit": "1755a9c8e9601a453a4a4e86e4174f7a36e13dbc",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": [
