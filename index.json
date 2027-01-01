@@ -396,11 +396,11 @@
         "en-US": "Translate selected text with Google Translate, look up each word of a selection, copy it or replace the selection.",
         "zh-CN": "使用 Google 翻译查看选区译文、逐词查询释义、复制译文或替换选区。"
       },
-      "detailSha256": "30aafc96e6e823ea8deaf670a60b7047a064fd829a9cd9d7325e955571bd657f",
+      "detailSha256": "5de3a96864cda2a0ac1227edb28f4e2a3502998451f8442a3e474199b14aad80",
       "download": {
-        "filesSha256": "024a56d0d25426ccc8d6aa2c74d4673a19323b44e0859215450594bc63275344",
+        "filesSha256": "6ea1fa4421a72190997f10c27733b32a21c2779bedf4eecacf27998cf6f58a3c",
         "type": "github-archive",
-        "url": "https://codeload.github.com/chinring7/winc-google-translate/zip/2f2a658d912af0a9b09da3386ab8648ab63cffd8"
+        "url": "https://codeload.github.com/chinring7/winc-google-translate/zip/68de19645a9e988ac671956ef55ac97aa01bf61f"
       },
       "id": "chinring7.winc-google-translate",
       "kind": "code",
@@ -412,10 +412,10 @@
         "process"
       ],
       "platforms": [],
-      "registrationSha256": "06400a2983df8bd580b4850ab14b116dd254f1af9d3a242bb0ecec92730095fe",
+      "registrationSha256": "4d328bb755cc62dda51dee1db6ed0cdf636cb4e987acc62aedf3a703a6825ec5",
       "source": {
-        "commit": "2f2a658d912af0a9b09da3386ab8648ab63cffd8",
-        "committedAt": "2027-01-01T13:39:30+08:00",
+        "commit": "68de19645a9e988ac671956ef55ac97aa01bf61f",
+        "committedAt": "2027-01-01T15:42:37+08:00",
         "official": false,
         "ownerId": "160372878",
         "path": "plugins/winc-google-translate",
@@ -423,7 +423,7 @@
         "url": "https://github.com/chinring7/winc-google-translate"
       },
       "status": "active",
-      "version": "1.3.8",
+      "version": "1.4.0",
       "winc": ">=0.4.0"
     },
     {
@@ -1095,11 +1095,11 @@
       "descriptions": {
         "en-US": "Japanese interface localization for Winc."
       },
-      "detailSha256": "555f13328e8a93fae6107dc66f98ca33ec704093586052182f3b98376d5d693a",
+      "detailSha256": "799bb71656a4fe98361664f08a85c0e9eebea8116677ae83d52b89b787d9a45c",
       "download": {
-        "filesSha256": "8db4b615c5e18818fafbc4a0c70a067edc173dbf1ecef6f536b4babba7f3fea3",
+        "filesSha256": "e432b5adb8c00b5595c6ad74ed18aa2e40f6bc6188006ffe2d17a74589b8cdee",
         "type": "github-archive",
-        "url": "https://codeload.github.com/hebekeg/winc-japanese/zip/099da3193286a6dd1c2b3971902b84c1b8dd38d1"
+        "url": "https://codeload.github.com/hebekeg/winc-japanese/zip/bd397ffd93bec4cdbe9e2ffb2936621976922ded"
       },
       "id": "hebekeg.japanese",
       "kind": "declarative",
@@ -1108,10 +1108,10 @@
       },
       "permissions": [],
       "platforms": [],
-      "registrationSha256": "277e58fadcfac6242a67ac9a3dd0e0996dcea7417c7aa05957e4df5e3a2712e9",
+      "registrationSha256": "187bd948a0ffbdcab377b2f63ed5cb76d1abfcab12b340efb05c62c7471dbd94",
       "source": {
-        "commit": "099da3193286a6dd1c2b3971902b84c1b8dd38d1",
-        "committedAt": "2026-12-31T18:30:40+09:00",
+        "commit": "bd397ffd93bec4cdbe9e2ffb2936621976922ded",
+        "committedAt": "2027-01-01T07:56:16Z",
         "official": false,
         "ownerId": "32514646",
         "path": "plugins/hebekeg.japanese",
@@ -1119,7 +1119,7 @@
         "url": "https://github.com/hebekeg/winc-japanese"
       },
       "status": "active",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "winc": ">=0.4.0"
     },
     {
@@ -1862,13 +1862,13 @@
         "ai"
       ],
       "descriptions": {
-        "en-US": "按 Codex 对话查看 apply_patch 的文件差异，支持单文件和整回合恢复。从 0.1.3 升级后，请在时间线设置中启用 MCP 并重新信任 Hook。"
+        "en-US": "按 Codex 对话连续滚动查看 apply_patch 文件差异，支持单文件和整回合恢复。"
       },
-      "detailSha256": "2fe2ddca615c233543539b980e0cf9ca2fd6278fdead9d5218d5f2721cf828e3",
+      "detailSha256": "0d9451e39033279a09a5124a17d9dc41c8435afcbfba8e86e3467e5f73550889",
       "download": {
-        "filesSha256": "8c9fd87c60c91cfaf839321af55060a651708714a4af89665cbc037a58c3afda",
+        "filesSha256": "abf54965fb10bdd206d069df81c5afdc7e95914bd5b4bbdb0d2a3f0f22bdef06",
         "type": "github-archive",
-        "url": "https://codeload.github.com/qiukangsong1992-sketch/edit-timeline-winc/zip/6ecb077d99a0b0a87a83ef954445f9686af34c06"
+        "url": "https://codeload.github.com/qiukangsong1992-sketch/edit-timeline-winc/zip/0952e0c050c2b4afaa852e8348f69930ddc96d93"
       },
       "id": "karson1992.edit-timeline",
       "kind": "code",
@@ -1882,10 +1882,10 @@
       "platforms": [
         "windows"
       ],
-      "registrationSha256": "004d2e01d275a760fe764a326d4a2b0b56e8f35b051b4fe11cfc38df7e92e39d",
+      "registrationSha256": "816319e77059d7cff8b660b23f034329df72ff9a71ac1bc16a03c3a618e696c9",
       "source": {
-        "commit": "6ecb077d99a0b0a87a83ef954445f9686af34c06",
-        "committedAt": "2027-01-01T13:29:34+08:00",
+        "commit": "0952e0c050c2b4afaa852e8348f69930ddc96d93",
+        "committedAt": "2027-01-01T21:30:42+08:00",
         "official": false,
         "ownerId": "278322017",
         "path": "plugins/timeline",
@@ -1893,7 +1893,7 @@
         "url": "https://github.com/qiukangsong1992-sketch/edit-timeline-winc"
       },
       "status": "active",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "winc": ">=0.4.0"
     },
     {
@@ -5488,6 +5488,50 @@
         "tools"
       ],
       "descriptions": {
+        "en-US": "Complete file and folder paths in every language with mappings, aliases, exclusions, and transformations.",
+        "zh-CN": "为所有语言补全文件和文件夹路径，支持映射、别名、排除规则和文本转换。"
+      },
+      "detailSha256": "b7c85dadfc225c8f0882a186ec6062a5ecb57ff95184969f3e9e89ca9c874cce",
+      "download": {
+        "filesSha256": "03385c4cc3d449ba0fd6a0ccf300ed31fc7dfa3b6a1d7a8421c49b7e29080631",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/wzdnzd/winc-plugins/zip/d30c073e85bbb86e52450065b2df26697f7851ba"
+      },
+      "id": "wzdnzd.path-autocomplete",
+      "kind": "code",
+      "names": {
+        "en-US": "Path Autocomplete",
+        "zh-CN": "Path Autocomplete"
+      },
+      "permissions": [
+        "commands",
+        "file",
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows"
+      ],
+      "registrationSha256": "8e5b6008db8942bb4c47465ccc8f5cc5635bb8e792218fc73de2b3123b325a53",
+      "source": {
+        "commit": "d30c073e85bbb86e52450065b2df26697f7851ba",
+        "committedAt": "2027-01-01T06:45:22Z",
+        "official": false,
+        "ownerId": "8565764",
+        "path": "plugins/path-autocomplete",
+        "repositoryId": "1520020473",
+        "url": "https://github.com/wzdnzd/winc-plugins"
+      },
+      "status": "active",
+      "version": "0.1.2",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
+        "tools"
+      ],
+      "descriptions": {
         "en-US": "Language-agnostic word completion from open documents with first-character anchored subsequence matching.",
         "zh-CN": "基于已打开文档的语言无关单词补全，使用首字符锚定的有序子序列匹配。"
       },
@@ -5766,8 +5810,8 @@
       "winc": ">=0.4.0"
     }
   ],
-  "publishedAt": "2027-01-01T13:49:31+00:00",
-  "registryCommit": "66faad905d8c9845ef675ce09e0d27000b745213",
+  "publishedAt": "2027-01-01T14:06:04+00:00",
+  "registryCommit": "b493b1c4684aa38dbb464397edc70257392a55ce",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": [
