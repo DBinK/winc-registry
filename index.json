@@ -2410,11 +2410,11 @@
       "descriptions": {
         "en-US": "An unofficial port of Material Icon Theme for Winc. Matches files by name and extension using a static set of SVG icons."
       },
-      "detailSha256": "41e9c9100e2617bb2a9eafe888fd89f67446c7203846e526e58b89c939252b21",
+      "detailSha256": "46203b257040d8e80d695616bd5cbee9e7040b40f32ff96c8e88fcde8e58633d",
       "download": {
-        "filesSha256": "b30229c5233293d995606518dcae6ead087428715393298a2d24161a57f6dcce",
+        "filesSha256": "c15997f0b332b0c3172ba78a2b09962aba8fbee56536e96b4647c2c53e79a5e7",
         "type": "github-archive",
-        "url": "https://codeload.github.com/M-Kepler/winc-material-icons/zip/dfdb3a51558513c543e5281ae8f2f4d9037e8262"
+        "url": "https://codeload.github.com/M-Kepler/winc-material-icons/zip/d43bbba59d2211cba84639081adc316bab6553d4"
       },
       "id": "m-kepler.material-icons",
       "kind": "declarative",
@@ -2423,10 +2423,10 @@
       },
       "permissions": [],
       "platforms": [],
-      "registrationSha256": "4d165570a6fd28650afa16fa1d03f65b159b3cc4a283a6b9cdc081fe7997da21",
+      "registrationSha256": "71b311ec6dd5fb2300bf07b96b913dd8af9e46d4bb7507d896d986d9fc05df40",
       "source": {
-        "commit": "dfdb3a51558513c543e5281ae8f2f4d9037e8262",
-        "committedAt": "2026-12-28T12:26:40+08:00",
+        "commit": "d43bbba59d2211cba84639081adc316bab6553d4",
+        "committedAt": "2027-01-01T09:56:57Z",
         "official": false,
         "ownerId": "10304170",
         "path": "plugins/material-icons",
@@ -2434,7 +2434,7 @@
         "url": "https://github.com/M-Kepler/winc-material-icons"
       },
       "status": "active",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "winc": ">=0.4.0"
     },
     {
@@ -3422,11 +3422,11 @@
       "descriptions": {
         "en-US": "Color theme that helps you navigate through the code"
       },
-      "detailSha256": "7097677c0c66e2a30b2dcf2f704cecc49fca91dbce8da48b47063c437fcfc90e",
+      "detailSha256": "9eeeff85f6806cbfeb65be8b04b331ea4e46bcbae4173842effe504fb33b9e90",
       "download": {
-        "filesSha256": "340e1ac83fbcf14e35010b10612661c108b38a8bff07d9fb15f981c59d456e67",
+        "filesSha256": "9121225aec7515244b251772bfa28140c7ef81b60e8b1f3542c9d2e34f209724",
         "type": "github-archive",
-        "url": "https://codeload.github.com/skatromb/navigate-theme/zip/1299eb8e0f7d8ce78e87959df2b7bfd763b196c2"
+        "url": "https://codeload.github.com/skatromb/navigate-theme/zip/99af523f452bddc9ef95db5aa1496ffdd46c8ed5"
       },
       "id": "skatromb.navigate-theme",
       "kind": "declarative",
@@ -3435,10 +3435,10 @@
       },
       "permissions": [],
       "platforms": [],
-      "registrationSha256": "1407ecabacab85364f2c6a49de4b1b2928e1e03aa22f63b8ff9235d9b1b19d63",
+      "registrationSha256": "9b96871122e1740b57d19ba506f69b71f1309937f20e9c1a1d100b311aad8dde",
       "source": {
-        "commit": "1299eb8e0f7d8ce78e87959df2b7bfd763b196c2",
-        "committedAt": "2027-01-01T18:42:20+01:00",
+        "commit": "99af523f452bddc9ef95db5aa1496ffdd46c8ed5",
+        "committedAt": "2027-01-02T00:18:13+01:00",
         "official": false,
         "ownerId": "1759463",
         "path": "plugins/navigate",
@@ -3446,7 +3446,7 @@
         "url": "https://github.com/skatromb/navigate-theme"
       },
       "status": "active",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "winc": ">=0.4.408"
     },
     {
@@ -6057,8 +6057,8 @@
       "winc": ">=0.4.0"
     }
   ],
-  "publishedAt": "2027-01-02T05:20:25+00:00",
-  "registryCommit": "770b1be5db0bcc2bf5567a0f40187aa99265e4ee",
+  "publishedAt": "2027-01-02T05:21:51+00:00",
+  "registryCommit": "ea586c6bc45b9e8b62e58a0f2f5ec9d1b417095d",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": [
