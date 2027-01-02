@@ -3113,6 +3113,45 @@
     },
     {
       "categories": [
+        "ai"
+      ],
+      "descriptions": {
+        "en-US": "Adds an Agents toolbar button that opens a dialog to launch Codex CLI, Claude Code, OpenCode, Pi, GitHub Copilot, Antigravity, Grok Build, and dsh in the integrated terminal."
+      },
+      "detailSha256": "e71e27f7f315824b2fb9f27e0819a722921f3badf23cc8a6949eda710045d132",
+      "download": {
+        "filesSha256": "11e889cc842b54b5e4d9593f9be44aedd2b924805336326d924a03d164397726",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/robertluwang/winc-plugins/zip/781beb10c682579df2d7281911b791284dbb2a71"
+      },
+      "id": "robertluwang.ai-launchers",
+      "kind": "declarative",
+      "names": {
+        "en-US": "AI Agent Launchers"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "linux"
+      ],
+      "registrationSha256": "c0c08e0a23ee5592873a81edbfa6db4b52620f83512b89ec670ca50721686b25",
+      "source": {
+        "commit": "781beb10c682579df2d7281911b791284dbb2a71",
+        "committedAt": "2027-01-01T15:58:46-05:00",
+        "official": false,
+        "ownerId": "20781253",
+        "path": "plugins/ai-launchers",
+        "repositoryId": "1520939153",
+        "url": "https://github.com/robertluwang/winc-plugins"
+      },
+      "status": "active",
+      "version": "0.1.0",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
         "localizations"
       ],
       "descriptions": {
@@ -3482,6 +3521,88 @@
       "status": "active",
       "version": "7.3.6",
       "winc": ">=0.3.1030"
+    },
+    {
+      "categories": [
+        "viewers"
+      ],
+      "descriptions": {
+        "en-US": "Inspect archive contents, compare sizes and browse DEX classes, Android manifests, images and text. Supports encrypted ZIP files.",
+        "zh-CN": "展开文件树，比较包体大小，浏览 DEX 类、Android 清单、图片与文本。支持加密 ZIP。"
+      },
+      "detailSha256": "858049b6916ad30778c01928f2b18799b22149e53e3d78c2bbf67ef58a553fb0",
+      "download": {
+        "filesSha256": "255b757089f7bd39ea428c66b15ee918f2b3f040cd584e5baf6e101b53c1bca6",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/sorosunrain/winc-archive-preview/zip/c8d5a314c1b0e553be8e484aeb95762648427a2f"
+      },
+      "id": "sorosunrain.archive-preview",
+      "kind": "code",
+      "names": {
+        "en-US": "APK & ZIP Preview",
+        "zh-CN": "APK 与 ZIP 预览"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "registrationSha256": "ed93a2ff36d23cc62d0ac4bf599bc5d2cf3588cfcddc15ce0959893d2a16d674",
+      "source": {
+        "commit": "c8d5a314c1b0e553be8e484aeb95762648427a2f",
+        "committedAt": "2027-01-02T09:11:41+08:00",
+        "official": false,
+        "ownerId": "10646353",
+        "path": "plugins/archive-preview",
+        "repositoryId": "1517788972",
+        "url": "https://github.com/sorosunrain/winc-archive-preview"
+      },
+      "status": "active",
+      "version": "1.0.1",
+      "winc": ">=0.4.0"
+    },
+    {
+      "categories": [
+        "viewers"
+      ],
+      "descriptions": {
+        "en-US": "Play, pause and seek local audio with a single playback bar.",
+        "zh-CN": "用一条播放栏试听本地音频，支持暂停和拖动定位。"
+      },
+      "detailSha256": "71a5db40d278b99a77745391cfe74d706451a84e291ccd8a2d579928755ef18f",
+      "download": {
+        "filesSha256": "63973bbed34ca744397e32701f31e677e0908314d15bbb4bf2c7608a915b6b1d",
+        "type": "github-archive",
+        "url": "https://codeload.github.com/sorosunrain/winc-audio-preview/zip/90c9f5a91b82747f3ad4550d8bf9eb2e2f6234fa"
+      },
+      "id": "sorosunrain.audio-preview",
+      "kind": "code",
+      "names": {
+        "en-US": "Audio Preview",
+        "zh-CN": "音频预览"
+      },
+      "permissions": [
+        "process"
+      ],
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "registrationSha256": "2ea262f01074aa10c6762daf0a11a271f5a3ee7204ac7b6a9024cef5e3173dde",
+      "source": {
+        "commit": "90c9f5a91b82747f3ad4550d8bf9eb2e2f6234fa",
+        "committedAt": "2027-01-02T09:25:40+08:00",
+        "official": false,
+        "ownerId": "10646353",
+        "path": "plugins/audio-preview",
+        "repositoryId": "1516515470",
+        "url": "https://github.com/sorosunrain/winc-audio-preview"
+      },
+      "status": "active",
+      "version": "1.1.1",
+      "winc": ">=0.4.0"
     },
     {
       "categories": [
@@ -6057,8 +6178,8 @@
       "winc": ">=0.4.0"
     }
   ],
-  "publishedAt": "2027-01-02T05:21:51+00:00",
-  "registryCommit": "ea586c6bc45b9e8b62e58a0f2f5ec9d1b417095d",
+  "publishedAt": "2027-01-02T05:23:36+00:00",
+  "registryCommit": "94c4c6b618a1ff919bb38e48bce6f4106de93029",
   "schemaVersion": 1,
   "tool": "winc-registry 1",
   "withdrawn": [
