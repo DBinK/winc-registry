@@ -3,7 +3,7 @@ owner_id = 21201676
 repository_id = 1520672735
 path = "plugins/omnidiff"
 version = "0.1.0"
-commit = "02404ae7136bcdc75d642f19981d51af24601f17"
+commit = "bd06cefabb2a1b20f476c4b825c8fecc666abdcb"
 
 [[authors]]
 name = "DBinK"
